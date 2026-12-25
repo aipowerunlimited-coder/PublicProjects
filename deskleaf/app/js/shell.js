@@ -1,6 +1,6 @@
 'use strict';
 /* ===== App shell: home screen, document chrome, saving, opening ===== */
-const Apps = {};   // filled in by word.js, excel.js, powerpoint.js
+const Apps = Object.create(null);   // filled in by word.js, excel.js, powerpoint.js
 const Shell = {
   async start() {
     this.theme(localStorage.deskleafTheme || 'light');
@@ -62,7 +62,7 @@ const Shell = {
     this.stat = h('span', { class: 'saved', role: 'status' }, 'Saved on this computer'); const ws = h('div', { class: 'ws' }), sb = h('div', { class: 'sbar' }), rib = h('div');
     const ib = (i, t, f) => h('button', { class: 'ib', title: t, 'aria-label': t, html: icon(i), onmousedown: e => e.preventDefault(), onclick: f });
     $('#app').replaceChildren(h('div', { class: 'frame' }, h('div', { class: 'tbar' }, ib('home', 'Home', () => location.hash = ''), ib('save', 'Save to a file (Ctrl+S)', () => this.save()), ib('undo', 'Undo (Ctrl+Z)', () => this.app?.undo()), ib('redo', 'Redo (Ctrl+Y)', () => this.app?.redo()), h('span', { class: 'badge sm' }, A.letter), name, this.stat, h('span', { class: 'sp' }), ib('moon', 'Light / dark', () => this.toggleTheme())), rib, ws, sb));
-    try { this.app = A.mount({ ws, sb, data, meta }); } catch (e) { console.error(e); this.app = null; ws.replaceChildren(h('div', { class: 'empty' }, 'This document could not be opened: ' + e.message)); return; }
+    try { scrub(data); this.app = A.mount({ ws, sb, data, meta }); } catch (e) { console.error(e); this.app = null; ws.replaceChildren(h('div', { class: 'empty' }, 'This document could not be opened: ' + e.message)); return; }
     rib.replaceWith(this.app.ribbon.el); this.app.ready?.();
   },
   fileMenu(at) {

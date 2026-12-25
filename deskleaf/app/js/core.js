@@ -76,6 +76,13 @@ const Zip = {
   crcT: (() => { const t = new Uint32Array(256); for (let i = 0; i < 256; i++) { let c = i; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[i] = c; } return t; })(),
   crc(b) { let c = -1; for (let i = 0; i < b.length; i++) c = this.crcT[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ -1) >>> 0; },
   async pipe(b, S) { return new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(S)).arrayBuffer()); },
+  /* unpacking stops at a limit, so a small file that unpacks to an enormous one cannot use up the memory */
+  MAX: 400e6, FILES: 20000, BIG: 'This file unpacks to far more data than a normal document, so it was not opened.',
+  async unpack(b, left) {
+    const rd = new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(), parts = []; let n = 0;
+    for (;;) { const { done, value } = await rd.read(); if (done) break; n += value.length; if (n > left) { rd.cancel().catch(() => { }); throw Error(this.BIG); } parts.push(value); }
+    const o = new Uint8Array(n); n = 0; for (const p of parts) { o.set(p, n); n += p.length; } return o;
+  },
   async write(files) {
     const enc = new TextEncoder(), parts = [], dir = []; let off = 0;
     for (const [name, v] of Object.entries(files)) {
@@ -94,11 +101,11 @@ const Zip = {
     const b = new Uint8Array(buf), v = new DataView(b.buffer, b.byteOffset, b.length), out = {}; let e = b.length - 22;
     while (e >= 0 && v.getUint32(e, true) !== 0x06054b50) e--;
     if (e < 0) throw Error('This is not a valid Office file. Older .doc, .xls and .ppt files, and password-protected files, are not supported.');
-    let p = v.getUint32(e + 16, true); const n = v.getUint16(e + 10, true);
+    let p = v.getUint32(e + 16, true), left = this.MAX; const n = v.getUint16(e + 10, true); if (n > this.FILES) throw Error(this.BIG);
     for (let i = 0; i < n; i++) {
       const m = v.getUint16(p + 10, true), cs = v.getUint32(p + 20, true), nl = v.getUint16(p + 28, true), xl = v.getUint16(p + 30, true), cl = v.getUint16(p + 32, true), lo = v.getUint32(p + 42, true);
       const name = new TextDecoder().decode(b.subarray(p + 46, p + 46 + nl)), s = lo + 30 + v.getUint16(lo + 26, true) + v.getUint16(lo + 28, true), d = b.subarray(s, s + cs);
-      if (!name.endsWith('/')) out[name] = m === 0 ? d : await this.pipe(d, new DecompressionStream('deflate-raw'));
+      if (!name.endsWith('/')) { const x = out[name] = m === 0 ? d : await this.unpack(d, left); if ((left -= x.length) < 0) throw Error(this.BIG); }
       p += 46 + nl + xl + cl;
     }
     return new Pkg(out);
@@ -161,6 +168,7 @@ function sanitize(html, foreign) {
       if (foreign) for (const p of ['width', 'height', 'display', 'float', 'margin-left', 'margin-right', 'text-indent', 'line-height']) if (c.tagName !== 'IMG') delete keep[p];
       const cls = [...c.classList].filter(x => OKCLS.test(x)).join(' ');
       for (const a of [...c.attributes]) if (!OKATTR.has(a.name)) c.removeAttribute(a.name);
+      if (/^(app|print)$/.test(c.id)) c.removeAttribute('id');
       if (cls) c.className = cls; for (const p in keep) c.style.setProperty(p, keep[p]);
       if (c.tagName === 'A' && !/^(https?:|mailto:|#)/i.test(c.getAttribute('href') || '')) c.removeAttribute('href');
       if (c.tagName === 'IMG' && !/^data:image\//i.test(c.getAttribute('src') || '')) { c.remove(); continue; }
@@ -168,6 +176,41 @@ function sanitize(html, foreign) {
     }
   })(d.body);
   return d.body.innerHTML;
+}
+
+/* ---------- safe document data ----------
+   Every document passes through here before it is shown, wherever it came from. Colours, numbers, fonts,
+   pictures and links must look like what they claim to be. Rich text goes through sanitize() instead. */
+const okCol = c => typeof c === 'string' && /^(@(bg|tx2?|[hb]|a[1-9])|#[0-9a-f]{3,8}|rgba?\([\d.,% ]+\)|transparent)$/i.test(c);
+const SCRUB = {
+  col: /^(color|fill|line|bg|fc|tab|tx|tx2|text)$/, cols: /^(a|colors|g)$/, num: /^(x|y|w|h|r|fs|op|rd|pad|lw|lh|size|m[tblr]|ind)$/, font: /^(font|hf|bf|ff)$/, word: /^(al|va|fit|trans|t|g|type|pt|fx|tr)$/, map: /^(colW|rowH)$/
+};
+function scrub(o, inCell) {
+  if (Array.isArray(o)) { for (const v of o) if (v && typeof v === 'object') scrub(v, inCell); return o; }
+  for (const k of Object.keys(o)) {
+    const v = o[k];
+    if (k === 'names') { for (const n in v) if (typeof v[n] !== 'string') delete v[n]; continue; }
+    if (k === 'rows' && Array.isArray(v)) { scrub(v, true); continue; }
+    if (v && typeof v === 'object') {
+      if (SCRUB.map.test(k)) { for (const n in v) if (!Number.isFinite(v[n])) delete v[n]; }
+      else if (k === 'bd') { for (const n in v) if (!Array.isArray(v[n]) || !/^[a-z]+$/i.test(v[n][0]) || v[n][1] && !okCol(v[n][1])) delete v[n]; }
+      else if (k === 'deco') o[k] = Array.isArray(v) ? v.filter(d => Array.isArray(d) && d.slice(0, 4).every(q => Number.isFinite(q) || q === 'B' || q === 'H') && okCol(d[4])) : [];
+      else if (SCRUB.cols.test(k) && Array.isArray(v)) o[k] = v.map(c => okCol(c) ? c : '#888888');
+      else scrub(v, false);
+      if (k === 'theme') { const six = (c, d) => /^#[0-9a-f]{6}$/i.test(c) ? c : d; v.bg = six(v.bg, '#ffffff'); v.tx = six(v.tx, '#1f1f1f'); v.tx2 = six(v.tx2, '#595959'); v.a = Array.from({ length: 6 }, (_, i) => six((v.a || o[k].a)?.[i], '#888888')); }
+      continue;
+    }
+    if (v == null || typeof v === 'boolean') continue;
+    if (k === 'active') { if (!o.sheets?.[v] || !Number.isInteger(v)) o[k] = 0; }
+    else if (k === 'id') o[k] = String(v).replace(/[^\w-]/g, '');
+    else if (SCRUB.font.test(k)) o[k] = String(v).replace(/["'<>;{}\\]/g, '');
+    else if (k === 'img') { if (!/^data:image\/[\w.+-]+;base64,[\w+/=]*$/.test(v)) delete o[k]; }
+    else if (k === 'link') { if (!/^(https?:|mailto:|#)/i.test(v)) delete o[k]; }
+    else if (SCRUB.col.test(k)) { if (typeof v === 'string' && !okCol(v)) o[k] = null; }
+    else if (SCRUB.num.test(k) && !(inCell && k === 'h')) { if (!Number.isFinite(v)) { const n = parseFloat(v); if (Number.isFinite(n)) o[k] = n; else delete o[k]; } }
+    else if (SCRUB.word.test(k) && k !== 't' && typeof v === 'string' && !/^[\w-]*$/.test(v)) delete o[k];
+  }
+  return o;
 }
 
 /* ---------- rich text walking (shared by the Word and PowerPoint exporters) ---------- */

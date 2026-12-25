@@ -15,5 +15,7 @@ It is made for Windows PCs and not tested on other devices.
 2. Go to <https://aipowerunlimited-coder.github.io/PublicProjects/deskleaf/>
 3. Choose **Install Deskleaf**, then **Install**.
 
+Prefer to watch? See the [two-minute video on installing and using Deskleaf](https://youtu.be/JHaT_p4-ORc).
+
 Only the owner can change this repository. To report a problem, open an issue.
 For a security problem, see [SECURITY.md](SECURITY.md). Use is covered by the [LICENSE](LICENSE).

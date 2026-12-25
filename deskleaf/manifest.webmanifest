@@ -2,7 +2,7 @@
   "id": "./app/",
   "name": "Deskleaf",
   "short_name": "Deskleaf",
-  "description": "Free documents, spreadsheets and presentations that stay on your computer.",
+  "description": "Free documents, spreadsheets, presentations, snapshots and screen recordings that stay on your computer.",
   "start_url": "./app/",
   "scope": "./",
   "display": "standalone",
@@ -17,7 +17,8 @@
   "shortcuts": [
     { "name": "Writer (documents)", "url": "./app/?app=word" },
     { "name": "Sheets (spreadsheets)", "url": "./app/?app=excel" },
-    { "name": "Slides (presentations)", "url": "./app/?app=ppt" }
+    { "name": "Slides (presentations)", "url": "./app/?app=ppt" },
+    { "name": "Snap (screen pictures and recordings)", "url": "./app/?app=snap" }
   ],
   "launch_handler": { "client_mode": "navigate-new" },
   "file_handlers": [{

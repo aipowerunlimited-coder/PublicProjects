@@ -264,7 +264,7 @@ function popup(at, body, o = {}) {
   closePop(); const m = h('div', { class: 'pop ' + (o.cls || ''), onmousedown: e => { if (!e.target.closest('input,select,textarea')) e.preventDefault(); } });
   if (Array.isArray(body)) for (const it of body.filter(Boolean)) {
     if (it === '-') m.append(h('hr')); else if (it.head) m.append(h('div', { class: 'ph' }, it.head));
-    else m.append(h('button', { class: 'mi' + (it.on ? ' on' : ''), disabled: it.off, style: it.style, onclick: () => { closePop(); it.run(); } }, h('span', { class: 'mic', html: it.icon ? icon(it.icon, 16) : it.on ? icon('check', 14) : '' }), h('span', { class: 'ml', ...(it.html ? { html: it.html } : {}) }, it.html ? null : it.label), it.key && h('kbd', {}, it.key)));
+    else m.append(h('button', { class: 'mi' + (it.on ? ' on' : ''), disabled: it.off, style: it.style, onclick: () => { closePop(); it.run(); } }, h('span', { class: 'mic', html: it.icon ? icon(it.icon, 16) : it.on ? icon('check', 14) : '' }), h('span', { class: 'ml', translate: it.raw ? 'no' : null, ...(it.html ? { html: it.html } : {}) }, it.html ? null : it.label), it.key && h('kbd', {}, it.key)));
   } else m.append(body);
   document.body.append(m); _pop = m;
   const r = at.getBoundingClientRect ? at.getBoundingClientRect() : { left: at.x, bottom: at.y, top: at.y };
@@ -288,7 +288,7 @@ function formDlg(title, fields, o = {}) {
   const els = {}, body = h('div', { class: 'form' });
   for (const f of fields) {
     if (f.note) { body.append(h('p', { class: 'note' }, f.note)); continue; }
-    let e; if (f.type === 'select') e = h('select', { value: f.v }, f.opts.map(x => Array.isArray(x) ? h('option', { value: x[0] }, x[1]) : h('option', { value: x }, x)));
+    let e; if (f.type === 'select') e = h('select', { value: f.v }, f.opts.map(x => Array.isArray(x) ? h('option', { value: x[0], translate: f.raw && x[0] !== '' ? 'no' : null }, x[1]) : h('option', { value: x }, x)));
     else if (f.type === 'area') e = h('textarea', { rows: f.rows || 4, value: f.v ?? '', placeholder: f.ph }); else if (f.type === 'check') { e = h('input', { type: 'checkbox' }); e.checked = !!f.v; }
     else e = h('input', { type: f.type || 'text', value: f.v ?? '', placeholder: f.ph, step: f.step || (f.type === 'number' ? 'any' : null), min: f.min, max: f.max });
     els[f.k] = e; body.append(f.type === 'check' ? h('label', { class: 'ck' }, e, f.label) : h('label', {}, h('span', {}, f.label), e));
@@ -323,7 +323,7 @@ class Ribbon {
   show(n) { this.cur = n; for (const k in this.panels) this.panels[k].hidden = k !== n; $$('.tab[data-t]', this.bar).forEach(t => { t.classList.toggle('on', t.dataset.t === n); t.setAttribute('aria-selected', t.dataset.t === n); }); }
   item(i, big) {
     let b; const tip = i.tip || i.label;
-    if (i.sel) { const s = h('span', { class: 'sv' }); b = h('button', { class: 'rsel', title: tip, 'aria-label': tip, style: `width:${i.w || 100}px`, onclick: () => popup(b, i.sel().map(o => typeof o === 'object' ? { ...o, on: o.label === s.textContent, run: () => (o.run || i.run)(o.v ?? o.label) } : { label: String(o), style: i.font ? `font-family:"${o}"` : '', on: String(o) === s.textContent, run: () => i.run(o) }), { cls: 'scroll' }) }, s, h('span', { html: icon('down', 12) })); this.items.push(() => s.textContent = i.get?.() ?? ''); return b; }
+    if (i.sel) { const s = h('span', { class: 'sv' }); b = h('button', { class: 'rsel', title: tip, 'aria-label': tip, style: `width:${i.w || 100}px`, onclick: () => popup(b, i.sel().map(o => typeof o === 'object' ? { ...o, on: o.label === s._v, run: () => (o.run || i.run)(o.v ?? o.label) } : { label: String(o), style: i.font ? `font-family:"${o}"` : '', raw: true, on: String(o) === s._v, run: () => i.run(o) }), { cls: 'scroll' }) }, s, h('span', { html: icon('down', 12) })); this.items.push(() => { const v = String(i.get?.() ?? ''); if (s._v !== v) s.textContent = s._v = v; }); return b; }
     if (i.color) {
       let last = i.def; const bar = h('i', { class: 'cbar', style: `background:${last}` }), set = c => { last = c; bar.style.background = (i.map && c ? i.map(c) : c) || 'transparent'; i.run(c); };
       b = h('span', { class: 'split' }, h('button', { class: 'rb', title: tip, 'aria-label': tip, onclick: () => i.run(last) }, i.glyph ? h('b', {}, i.glyph) : h('span', { html: icon(i.icon) }), bar), h('button', { class: 'rb arr', 'aria-label': tip + ' options', onclick: e => colorPop(e.currentTarget, set, { none: i.none, theme: i.theme?.(), map: i.map }), html: icon('down', 10) })); return b;

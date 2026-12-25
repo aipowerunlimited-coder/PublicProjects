@@ -1,0 +1,122 @@
+# English|Italiano|Español|Deutsch|हिन्दी|தமிழ்
+Layout|Layout|Diseño|Layout|लेआउट|தளவமைப்பு
+Review|Revisione|Revisar|Überprüfen|समीक्षा|மதிப்பாய்வு
+Document body|Corpo del documento|Cuerpo del documento|Dokumenttext|दस्तावेज़ का मुख्य भाग|ஆவணத்தின் உள்ளடக்கம்
+Word count|Conteggio parole|Contar palabras|Wörter zählen|शब्द गणना|சொல் எண்ணிக்கை
+Page {} of {}|Pagina {} di {}|Página {} de {}|Seite {} von {}|पृष्ठ {1} / {2}|பக்கம் {1} / {2}
+{} of {} words|{} di {} parole|{} de {} palabras|{} von {} Wörtern|{2} में से {1} शब्द|{2} இல் {1} சொற்கள்
+{} words|{} parole|{} palabras|{} Wörter|{} शब्द|{} சொற்கள்
+Pages|Pagine|Páginas|Seiten|पृष्ठ|பக்கங்கள்
+Words|Parole|Palabras|Wörter|शब्द|சொற்கள்
+Characters|Caratteri|Caracteres|Zeichen|वर्ण|எழுத்துகள்
+Characters without spaces|Caratteri senza spazi|Caracteres sin espacios|Zeichen ohne Leerzeichen|रिक्त स्थान के बिना वर्ण|இடைவெளியற்ற எழுத்துகள்
+Paragraphs|Paragrafi|Párrafos|Absätze|अनुच्छेद|பத்திகள்
+Reading time|Tempo di lettura|Tiempo de lectura|Lesezeit|पढ़ने का समय|வாசிக்கும் நேரம்
+{} min|{} min|{} min|{} Min.|{} मिनट|{} நிமிடம்
+Normal|Normale|Normal|Standard|सामान्य|இயல்பு
+Title|Titolo|Título|Titel|शीर्षक|தலைப்பு
+Subtitle|Sottotitolo|Subtítulo|Untertitel|उपशीर्षक|துணைத் தலைப்பு
+Heading 1|Titolo 1|Título 1|Überschrift 1|शीर्षक 1|தலைப்பு 1
+Heading 2|Titolo 2|Título 2|Überschrift 2|शीर्षक 2|தலைப்பு 2
+Heading 3|Titolo 3|Título 3|Überschrift 3|शीर्षक 3|தலைப்பு 3
+Quote|Citazione|Cita|Zitat|उद्धरण|மேற்கோள்
+Code|Codice|Código|Code|कोड|குறியீடு
+Select the text to format|Seleziona il testo da formattare|Selecciona el texto al que dar formato|Wählen Sie den Text zum Formatieren aus|फ़ॉर्मेट करने के लिए टेक्स्ट चुनें|வடிவமைக்க வேண்டிய உரையைத் தேர்ந்தெடுக்கவும்
+Text to display|Testo da visualizzare|Texto que se mostrará|Anzuzeigender Text|दिखाया जाने वाला टेक्स्ट|காட்ட வேண்டிய உரை
+Table of contents|Sommario|Índice|Inhaltsverzeichnis|विषय-सूची|பொருளடக்கம்
+Table of contents updated|Sommario aggiornato|Índice actualizado|Inhaltsverzeichnis aktualisiert|विषय-सूची अपडेट हुई|பொருளடக்கம் புதுப்பிக்கப்பட்டது
+Header|Intestazione|Encabezado|Kopfzeile|शीर्षलेख|மேற்குறிப்பு
+Footer|Piè di pagina|Pie de página|Fußzeile|पादलेख|அடிக்குறிப்பு
+Header & footer|Intestazione e piè di pagina|Encabezado y pie|Kopf- und Fußzeile|शीर्षलेख और पादलेख|மேல் மற்றும் அடிக்குறிப்பு
+You can use {page}, {pages}, {title} and {date}.|Puoi usare {page}, {pages}, {title} e {date}.|Puedes usar {page}, {pages}, {title} y {date}.|Sie können {page}, {pages}, {title} und {date} verwenden.|आप {page}, {pages}, {title} और {date} का उपयोग कर सकते हैं।|{page}, {pages}, {title}, {date} ஆகியவற்றைப் பயன்படுத்தலாம்.
+Select the text you want to comment on first|Seleziona prima il testo da commentare|Selecciona antes el texto que quieres comentar|Wählen Sie zuerst den Text für den Kommentar aus|पहले वह टेक्स्ट चुनें जिस पर टिप्पणी करनी है|முதலில் கருத்து சேர்க்க வேண்டிய உரையைத் தேர்ந்தெடுக்கவும்
+New comment|Nuovo commento|Nuevo comentario|Neuer Kommentar|नई टिप्पणी|புதிய கருத்து
+Comment|Commento|Comentario|Kommentar|टिप्पणी|கருத்து
+Comments|Commenti|Comentarios|Kommentare|टिप्पणियाँ|கருத்துகள்
+Show comments|Mostra commenti|Mostrar comentarios|Kommentare anzeigen|टिप्पणियाँ दिखाएँ|கருத்துகளைக் காட்டு
+Click a picture first|Fai prima clic su un'immagine|Haz clic antes en una imagen|Klicken Sie zuerst auf ein Bild|पहले किसी चित्र पर क्लिक करें|முதலில் ஒரு படத்தைக் கிளிக் செய்யவும்
+Click inside a table first|Fai prima clic in una tabella|Haz clic antes dentro de una tabla|Klicken Sie zuerst in eine Tabelle|पहले किसी तालिका के अंदर क्लिक करें|முதலில் அட்டவணைக்குள் கிளிக் செய்யவும்
+Select across two or more cells first|Seleziona prima due o più celle|Selecciona antes dos o más celdas|Wählen Sie zuerst mindestens zwei Zellen aus|पहले दो या अधिक सेल चुनें|முதலில் இரண்டு அல்லது அதற்கு மேற்பட்ட கலங்களைத் தேர்ந்தெடுக்கவும்
+This cell is not merged|Questa cella non è unita|Esta celda no está combinada|Diese Zelle ist nicht verbunden|यह सेल मिली हुई नहीं है|இந்தக் கலம் ஒன்றிணைக்கப்படவில்லை
+Navigation|Navigazione|Navegación|Navigation|नेविगेशन|வழிசெலுத்தல்
+Whole words only|Solo parole intere|Solo palabras completas|Nur ganze Wörter|केवल पूरे शब्द|முழுச் சொற்கள் மட்டும்
+Headings you add will be listed here.|Qui compariranno i titoli che aggiungi.|Aquí aparecerán los títulos que añadas.|Ihre Überschriften werden hier aufgelistet.|आपके जोड़े गए शीर्षक यहाँ दिखेंगे।|நீங்கள் சேர்க்கும் தலைப்புகள் இங்கே பட்டியலிடப்படும்.
+Go to|Vai a|Ir a|Gehe zu|यहाँ जाएँ|செல்
+Resolve|Risolvi|Resolver|Erledigen|हल करें|தீர்
+In line with text|In linea con il testo|En línea con el texto|Mit Text in Zeile|टेक्स्ट के साथ पंक्ति में|உரையுடன் வரிசையில்
+Wrap text, picture left|Testo intorno, immagine a sinistra|Ajustar texto, imagen a la izquierda|Textumbruch, Bild links|टेक्स्ट रैप, चित्र बाएँ|உரை சுற்றி, படம் இடப்புறம்
+Wrap text, picture right|Testo intorno, immagine a destra|Ajustar texto, imagen a la derecha|Textumbruch, Bild rechts|टेक्स्ट रैप, चित्र दाएँ|உரை சுற்றி, படம் வலப்புறம்
+Alt text|Testo alternativo|Texto alternativo|Alternativtext|वैकल्पिक टेक्स्ट|மாற்று உரை
+Describe this picture for people who cannot see it|Descrivi l'immagine per chi non può vederla|Describe la imagen para quienes no pueden verla|Beschreiben Sie das Bild für Menschen, die es nicht sehen können|जो लोग चित्र नहीं देख सकते उनके लिए इसका वर्णन करें|படத்தைப் பார்க்க முடியாதவர்களுக்காக அதை விவரிக்கவும்
+Delete picture|Elimina immagine|Eliminar imagen|Bild löschen|चित्र हटाएँ|படத்தை நீக்கு
+Insert row above|Inserisci riga sopra|Insertar fila arriba|Zeile oberhalb einfügen|ऊपर पंक्ति डालें|மேலே வரிசை செருகு
+Insert row below|Inserisci riga sotto|Insertar fila abajo|Zeile unterhalb einfügen|नीचे पंक्ति डालें|கீழே வரிசை செருகு
+Insert column left|Inserisci colonna a sinistra|Insertar columna a la izquierda|Spalte links einfügen|बाएँ स्तंभ डालें|இடப்புறம் நெடுவரிசை செருகு
+Insert column right|Inserisci colonna a destra|Insertar columna a la derecha|Spalte rechts einfügen|दाएँ स्तंभ डालें|வலப்புறம் நெடுவரிசை செருகு
+Delete row|Elimina riga|Eliminar fila|Zeile löschen|पंक्ति हटाएँ|வரிசையை நீக்கு
+Delete column|Elimina colonna|Eliminar columna|Spalte löschen|स्तंभ हटाएँ|நெடுவரிசையை நீக்கு
+Delete table|Elimina tabella|Eliminar tabla|Tabelle löschen|तालिका हटाएँ|அட்டவணையை நீக்கு
+Split cell|Dividi cella|Dividir celda|Zelle teilen|सेल विभाजित करें|கலத்தைப் பிரி
+Narrow|Stretti|Estrechos|Schmal|सँकरा|குறுகிய
+Moderate|Moderati|Moderados|Mittel|मध्यम|மிதமான
+Wide|Larghi|Anchos|Breit|चौड़ा|அகலமான
+Margins|Margini|Márgenes|Ränder|हाशिए|விளிம்புகள்
+Margins (inches)|Margini (pollici)|Márgenes (pulgadas)|Ränder (Zoll)|हाशिए (इंच)|விளிம்புகள் (அங்குலம்)
+Those margins leave no room for text|Con questi margini non resta spazio per il testo|Esos márgenes no dejan espacio para el texto|Diese Ränder lassen keinen Platz für Text|इन हाशियों में टेक्स्ट के लिए जगह नहीं बचती|இந்த விளிம்புகளில் உரைக்கு இடமில்லை
+Left indent (points)|Rientro sinistro (punti)|Sangría izquierda (puntos)|Einzug links (Punkt)|बायाँ इंडेंट (पॉइंट)|இடது உள்தள்ளல் (புள்ளிகள்)
+Right indent (points)|Rientro destro (punti)|Sangría derecha (puntos)|Einzug rechts (Punkt)|दायाँ इंडेंट (पॉइंट)|வலது உள்தள்ளல் (புள்ளிகள்)
+First line indent (points, negative for hanging)|Rientro prima riga (punti, negativo per sporgente)|Sangría de primera línea (puntos, negativa para francesa)|Erstzeileneinzug (Punkt, negativ für hängend)|पहली पंक्ति का इंडेंट (पॉइंट, लटकते के लिए ऋणात्मक)|முதல் வரி உள்தள்ளல் (புள்ளிகள், தொங்கலுக்கு எதிர்மறை)
+Space after (points)|Spazio dopo (punti)|Espacio después (puntos)|Abstand danach (Punkt)|बाद में दूरी (पॉइंट)|பின் இடைவெளி (புள்ளிகள்)
+Space before (points)|Spazio prima (punti)|Espacio antes (puntos)|Abstand davor (Punkt)|पहले दूरी (पॉइंट)|முன் இடைவெளி (புள்ளிகள்)
+Change case|Maiuscole/minuscole|Cambiar mayúsculas|Groß-/Kleinschreibung|अक्षर केस बदलें|எழுத்து வடிவை மாற்று
+Sentence case.|Iniziale di frase maiuscola.|Tipo oración.|Ersten Buchstaben im Satz groß.|वाक्य केस।|வாக்கிய வடிவம்.
+Title Case|Iniziali Maiuscole|Iniciales En Mayúscula|Jedes Wort Groß|शीर्षक केस|தலைப்பு வடிவம்
+UPPERCASE|MAIUSCOLO|MAYÚSCULAS|GROSSBUCHSTABEN|बड़े अक्षर|பெரிய எழுத்துகள்
+lowercase|minuscolo|minúsculas|kleinbuchstaben|छोटे अक्षर|சிறிய எழுத்துகள்
+Justify|Giustifica|Justificar|Blocksatz|दोनों ओर संरेखित करें|இருபுறமும் சீரமை
+Remove space after|Rimuovi spazio dopo|Quitar espacio después|Abstand danach entfernen|बाद की दूरी हटाएँ|பின் இடைவெளியை நீக்கு
+Add space after|Aggiungi spazio dopo|Añadir espacio después|Abstand danach hinzufügen|बाद में दूरी जोड़ें|பின் இடைவெளியைச் சேர்
+Paragraph options…|Opzioni paragrafo…|Opciones de párrafo…|Absatzoptionen…|अनुच्छेद विकल्प…|பத்தி விருப்பங்கள்…
+Page break|Interruzione di pagina|Salto de página|Seitenumbruch|पृष्ठ विराम|பக்க முறிவு
+Illustrations|Illustrazioni|Ilustraciones|Illustrationen|चित्रण|விளக்கப் படங்கள்
+Wrap text|Testo a capo|Ajustar texto|Textumbruch|टेक्स्ट रैप करें|உரையை மடக்கு
+Picture left|Immagine a sinistra|Imagen a la izquierda|Bild links|चित्र बाएँ|படம் இடப்புறம்
+Picture right|Immagine a destra|Imagen a la derecha|Bild rechts|चित्र दाएँ|படம் வலப்புறம்
+Page number|Numero di pagina|Número de página|Seitenzahl|पृष्ठ संख्या|பக்க எண்
+Bottom, centre|In basso al centro|Abajo, centro|Unten, Mitte|नीचे, बीच में|கீழே, மையம்
+Bottom, “Page X of Y”|In basso, “Pagina X di Y”|Abajo, “Página X de Y”|Unten, „Seite X von Y“|नीचे, “पृष्ठ X / Y”|கீழே, “பக்கம் X / Y”
+Top, right|In alto a destra|Arriba, derecha|Oben, rechts|ऊपर, दाएँ|மேலே, வலது
+Page setup|Imposta pagina|Configurar página|Seite einrichten|पृष्ठ सेटअप|பக்க அமைப்பு
+Orientation|Orientamento|Orientación|Ausrichtung|ओरिएंटेशन|திசை அமைவு
+Portrait|Verticale|Vertical|Hochformat|खड़ा|செங்குத்து
+Landscape|Orizzontale|Horizontal|Querformat|आड़ा|கிடைமட்டம்
+Watermark|Filigrana|Marca de agua|Wasserzeichen|वॉटरमार्क|நீர்க்குறி
+Text (leave empty for none)|Testo (lascia vuoto per nessuno)|Texto (vacío para ninguno)|Text (leer lassen für keinen)|टेक्स्ट (न चाहिए तो खाली छोड़ें)|உரை (வேண்டாமெனில் காலியாக விடவும்)
+Document|Documento|Documento|Dokument|दस्तावेज़|ஆவணம்
+Default font|Carattere predefinito|Fuente predeterminada|Standardschrift|डिफ़ॉल्ट फ़ॉन्ट|இயல்புநிலை எழுத்துரு
+Size (points)|Dimensione (punti)|Tamaño (puntos)|Größe (Punkt)|आकार (पॉइंट)|அளவு (புள்ளிகள்)
+Rows & columns|Righe e colonne|Filas y columnas|Zeilen und Spalten|पंक्तियाँ और स्तंभ|வரிசைகள் மற்றும் நெடுவரிசைகள்
+Row above|Riga sopra|Fila arriba|Zeile darüber|ऊपर पंक्ति|மேலே வரிசை
+Row below|Riga sotto|Fila abajo|Zeile darunter|नीचे पंक्ति|கீழே வரிசை
+Column left|Colonna a sinistra|Columna izquierda|Spalte links|बाएँ स्तंभ|இடது நெடுவரிசை
+Column right|Colonna a destra|Columna derecha|Spalte rechts|दाएँ स्तंभ|வலது நெடுவரிசை
+Cells|Celle|Celdas|Zellen|सेल|கலங்கள்
+Merge|Unisci|Combinar|Verbinden|मिलाएँ|ஒன்றிணை
+Split|Dividi|Dividir|Teilen|विभाजित करें|பிரி
+Cell shading|Sfondo cella|Sombreado de celda|Zellschattierung|सेल शेडिंग|கல நிழலிடல்
+No shading|Nessuno sfondo|Sin sombreado|Keine Schattierung|कोई शेडिंग नहीं|நிழலிடல் இல்லை
+Sort A to Z by this column|Ordina A-Z per questa colonna|Ordenar A-Z por esta columna|Nach dieser Spalte A–Z sortieren|इस स्तंभ से A से Z क्रम|இந்த நெடுவரிசைப்படி A முதல் Z
+Sort Z to A by this column|Ordina Z-A per questa colonna|Ordenar Z-A por esta columna|Nach dieser Spalte Z–A sortieren|इस स्तंभ से Z से A क्रम|இந்த நெடுவரிசைப்படி Z முதல் A
+Grid|Griglia|Cuadrícula|Gitter|ग्रिड|கட்டம்
+Banded|A righe alterne|Con bandas|Gestreift|धारीदार|பட்டையுள்ள
+No borders|Nessun bordo|Sin bordes|Keine Rahmen|कोई बॉर्डर नहीं|எல்லைகள் இல்லை
+Proofing|Strumenti di correzione|Corrección|Dokumentprüfung|प्रूफ़िंग|பிழைதிருத்தம்
+Spell check|Controllo ortografico|Ortografía|Rechtschreibprüfung|वर्तनी जाँच|எழுத்துப்பிழை சரிபார்ப்பு
+Underline misspelled words|Sottolinea le parole errate|Subrayar palabras mal escritas|Falsch geschriebene Wörter unterstreichen|गलत वर्तनी वाले शब्द रेखांकित करें|பிழையான சொற்களை அடிக்கோடிடு
+Read aloud|Leggi ad alta voce|Leer en voz alta|Vorlesen|ज़ोर से पढ़ें|உரக்கப் படி
+Page width|Larghezza pagina|Ancho de página|Seitenbreite|पृष्ठ की चौड़ाई|பக்க அகலம்
+Word document (.docx)|Documento Word (.docx)|Documento de Word (.docx)|Word-Dokument (.docx)|Word दस्तावेज़ (.docx)|Word ஆவணம் (.docx)
+Web page (.html)|Pagina web (.html)|Página web (.html)|Webseite (.html)|वेब पेज (.html)|இணையப் பக்கம் (.html)
+Plain text (.txt)|Testo semplice (.txt)|Texto sin formato (.txt)|Nur Text (.txt)|सादा टेक्स्ट (.txt)|எளிய உரை (.txt)
+PDF (through Print)|PDF (tramite Stampa)|PDF (mediante Imprimir)|PDF (über Drucken)|PDF (प्रिंट के ज़रिए)|PDF (அச்சு வழியாக)
+{t} style|Stile: {t}|Estilo: {t}|Formatvorlage: {t}|शैली: {t}|பாணி: {t}

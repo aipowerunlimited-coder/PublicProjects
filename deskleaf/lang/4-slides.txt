@@ -1,0 +1,172 @@
+# English|Italiano|Español|Deutsch|हिन्दी|தமிழ்
+Design|Progettazione|Diseño|Entwurf|डिज़ाइन|வடிவமைப்பு
+Transitions|Transizioni|Transiciones|Übergänge|ट्रांज़िशन|மாறுதல்கள்
+Animations|Animazioni|Animaciones|Animationen|ऐनिमेशन|அசைவூட்டங்கள்
+Slide show|Presentazione|Presentación|Bildschirmpräsentation|स्लाइड शो|ஸ்லைடு காட்சி
+Slides|Diapositive|Diapositivas|Folien|स्लाइडें|ஸ்லைடுகள்
+Slide|Diapositiva|Diapositiva|Folie|स्लाइड|ஸ்லைடு
+Slide {}|Diapositiva {}|Diapositiva {}|Folie {}|स्लाइड {}|ஸ்லைடு {}
+Slide {} of {}|Diapositiva {} di {}|Diapositiva {} de {}|Folie {} von {}|स्लाइड {1} / {2}|ஸ்லைடு {1} / {2}
+Click to add title|Fai clic per aggiungere un titolo|Haz clic para añadir un título|Titel durch Klicken hinzufügen|शीर्षक जोड़ने के लिए क्लिक करें|தலைப்பைச் சேர்க்க கிளிக் செய்யவும்
+Click to add text|Fai clic per aggiungere testo|Haz clic para añadir texto|Text durch Klicken hinzufügen|टेक्स्ट जोड़ने के लिए क्लिक करें|உரையைச் சேர்க்க கிளிக் செய்யவும்
+Click to add subtitle|Fai clic per aggiungere un sottotitolo|Haz clic para añadir un subtítulo|Untertitel durch Klicken hinzufügen|उपशीर्षक जोड़ने के लिए क्लिक करें|துணைத் தலைப்பைச் சேர்க்க கிளிக் செய்யவும்
+Heading|Intestazione|Encabezado|Überschrift|शीर्षक|தலைப்பு
+Place a picture here|Inserisci qui un'immagine|Coloca aquí una imagen|Hier ein Bild einfügen|यहाँ चित्र रखें|இங்கே ஒரு படத்தை வைக்கவும்
+What the number means|Che cosa significa il numero|Qué significa el número|Was die Zahl bedeutet|संख्या का अर्थ|எண்ணின் பொருள்
+Title slide|Diapositiva titolo|Diapositiva de título|Titelfolie|शीर्षक स्लाइड|தலைப்பு ஸ்லைடு
+Title and content|Titolo e contenuto|Título y contenido|Titel und Inhalt|शीर्षक और सामग्री|தலைப்பும் உள்ளடக்கமும்
+Section header|Intestazione sezione|Encabezado de sección|Abschnittsüberschrift|अनुभाग शीर्षक|பிரிவுத் தலைப்பு
+Two content|Due contenuti|Dos contenidos|Zwei Inhalte|दो सामग्री|இரு உள்ளடக்கம்
+Comparison|Confronto|Comparación|Vergleich|तुलना|ஒப்பீடு
+Title only|Solo titolo|Solo título|Nur Titel|केवल शीर्षक|தலைப்பு மட்டும்
+Text and picture|Testo e immagine|Texto e imagen|Text und Bild|टेक्स्ट और चित्र|உரையும் படமும்
+Big number|Numero grande|Número grande|Große Zahl|बड़ी संख्या|பெரிய எண்
+Fade|Dissolvenza|Atenuar|Verblassen|फ़ेड|மங்கல்
+Push|Spinta|Empujar|Schieben|धकेलें|தள்ளு
+Wipe|A comparsa|Barrido|Wischen|वाइप|துடை
+Cover|Copertura|Cubrir|Bedecken|ढकें|மூடல்
+Appear|Comparsa|Aparecer|Erscheinen|प्रकट|தோன்று
+Fly in|Entrata veloce|Volar hacia adentro|Einfliegen|उड़कर आना|பறந்து வா
+Notes for the presenter|Note per il relatore|Notas para el presentador|Notizen für den Vortrag|प्रस्तुतकर्ता के लिए नोट्स|வழங்குபவருக்கான குறிப்புகள்
+Notes|Note|Notas|Notizen|नोट्स|குறிப்புகள்
+Rotate|Ruota|Girar|Drehen|घुमाएँ|சுழற்று
+Fit to window|Adatta alla finestra|Ajustar a la ventana|An Fenster anpassen|विंडो में फ़िट करें|சாளரத்திற்குப் பொருத்து
+Slide sorter|Sequenza diapositive|Clasificador|Foliensortierung|स्लाइड सॉर्टर|ஸ்லைடு வரிசைப்படுத்தி
+Present|Presenta|Presentar|Präsentieren|प्रस्तुत करें|வழங்கு
+Select some text or a shape first|Seleziona prima del testo o una forma|Selecciona antes texto o una forma|Wählen Sie zuerst Text oder eine Form aus|पहले कुछ टेक्स्ट या आकृति चुनें|முதலில் உரை அல்லது வடிவத்தைத் தேர்ந்தெடுக்கவும்
+Add row|Aggiungi riga|Añadir fila|Zeile hinzufügen|पंक्ति जोड़ें|வரிசையைச் சேர்
+Add column|Aggiungi colonna|Añadir columna|Spalte hinzufügen|स्तंभ जोड़ें|நெடுவரிசையைச் சேர்
+Bring to front|Porta in primo piano|Traer al frente|In den Vordergrund|सबसे आगे लाएँ|முன்னே கொண்டு வா
+Send to back|Porta in secondo piano|Enviar al fondo|In den Hintergrund|सबसे पीछे भेजें|பின்னே அனுப்பு
+Bring forward|Porta avanti|Traer adelante|Eine Ebene nach vorne|आगे लाएँ|ஒருபடி முன்னே
+Send backward|Porta indietro|Enviar atrás|Eine Ebene nach hinten|पीछे भेजें|ஒருபடி பின்னே
+Group|Raggruppa|Agrupar|Gruppieren|समूह बनाएँ|குழுவாக்கு
+Ungroup|Separa|Desagrupar|Gruppierung aufheben|समूह हटाएँ|குழுவைப் பிரி
+Format options|Opzioni formato|Opciones de formato|Formatoptionen|फ़ॉर्मेट विकल्प|வடிவ விருப்பங்கள்
+A presentation needs at least one slide|Una presentazione deve avere almeno una diapositiva|Una presentación necesita al menos una diapositiva|Eine Präsentation braucht mindestens eine Folie|प्रस्तुति में कम से कम एक स्लाइड ज़रूरी है|விளக்கக்காட்சியில் குறைந்தது ஒரு ஸ்லைடு தேவை
+Select something first|Seleziona prima qualcosa|Selecciona algo antes|Wählen Sie zuerst etwas aus|पहले कुछ चुनें|முதலில் எதையாவது தேர்ந்தெடுக்கவும்
+Select three or more objects to distribute|Seleziona tre o più oggetti da distribuire|Selecciona tres o más objetos para distribuir|Wählen Sie mindestens drei Objekte zum Verteilen aus|बराबर दूरी के लिए तीन या अधिक ऑब्जेक्ट चुनें|சமமாகப் பரப்ப மூன்று அல்லது அதற்கு மேற்பட்ட பொருட்களைத் தேர்ந்தெடுக்கவும்
+Lines|Linee|Líneas|Linien|रेखाएँ|கோடுகள்
+Arrow|Freccia|Flecha|Pfeil|तीर|அம்பு
+Double arrow|Freccia doppia|Flecha doble|Doppelpfeil|दोहरा तीर|இரட்டை அம்பு
+Shapes|Forme|Formas|Formen|आकृतियाँ|வடிவங்கள்
+Shape|Forma|Forma|Form|आकृति|வடிவம்
+Select a table first|Seleziona prima una tabella|Selecciona antes una tabla|Wählen Sie zuerst eine Tabelle aus|पहले कोई तालिका चुनें|முதலில் அட்டவணையைத் தேர்ந்தெடுக்கவும்
+New slide|Nuova diapositiva|Nueva diapositiva|Neue Folie|नई स्लाइड|புதிய ஸ்லைடு
+Duplicate slide|Duplica diapositiva|Duplicar diapositiva|Folie duplizieren|स्लाइड डुप्लिकेट करें|ஸ்லைடைப் பிரதி எடு
+Copy slide|Copia diapositiva|Copiar diapositiva|Folie kopieren|स्लाइड कॉपी करें|ஸ்லைடை நகலெடு
+Show in slide show|Mostra nella presentazione|Mostrar en la presentación|In Präsentation anzeigen|स्लाइड शो में दिखाएँ|காட்சியில் காட்டு
+Hide in slide show|Nascondi nella presentazione|Ocultar en la presentación|In Präsentation ausblenden|स्लाइड शो में छिपाएँ|காட்சியில் மறை
+Hide slide|Nascondi diapositiva|Ocultar diapositiva|Folie ausblenden|स्लाइड छिपाएँ|ஸ்லைடை மறை
+Delete slide|Elimina diapositiva|Eliminar diapositiva|Folie löschen|स्लाइड हटाएँ|ஸ்லைடை நீக்கு
+Customise theme|Personalizza tema|Personalizar tema|Design anpassen|थीम कस्टमाइज़ करें|தீமைத் தனிப்பயனாக்கு
+Customise|Personalizza|Personalizar|Anpassen|कस्टमाइज़ करें|தனிப்பயனாக்கு
+Themes|Temi|Temas|Designs|थीम|தீம்கள்
+Secondary text|Testo secondario|Texto secundario|Sekundärtext|गौण टेक्स्ट|இரண்டாம் நிலை உரை
+Accent {}|Colore {}|Énfasis {}|Akzent {}|एक्सेंट {}|அழுத்த நிறம் {}
+Heading font|Carattere titoli|Fuente de títulos|Schrift für Überschriften|शीर्षक का फ़ॉन्ट|தலைப்பு எழுத்துரு
+Body font|Carattere corpo|Fuente del cuerpo|Schrift für Textkörper|मुख्य टेक्स्ट का फ़ॉन्ट|உள்ளடக்க எழுத்துரு
+Select a shape first|Seleziona prima una forma|Selecciona antes una forma|Wählen Sie zuerst eine Form aus|पहले कोई आकृति चुनें|முதலில் ஒரு வடிவத்தைத் தேர்ந்தெடுக்கவும்
+Colour…|Colore…|Color…|Farbe…|रंग…|நிறம்…
+Theme background|Sfondo del tema|Fondo del tema|Designhintergrund|थीम की पृष्ठभूमि|தீம் பின்னணி
+Gradient…|Sfumatura…|Degradado…|Farbverlauf…|ग्रेडिएंट…|நிறச் சாய்வு…
+Gradient background|Sfondo sfumato|Fondo degradado|Hintergrund mit Farbverlauf|ग्रेडिएंट पृष्ठभूमि|நிறச் சாய்வுப் பின்னணி
+From|Da|De|Von|से|இருந்து
+To|A|A|Bis|तक|வரை
+Use this background on all slides|Usa questo sfondo su tutte le diapositive|Usar este fondo en todas las diapositivas|Diesen Hintergrund für alle Folien verwenden|यह पृष्ठभूमि सभी स्लाइडों पर लगाएँ|இந்தப் பின்னணியை எல்லா ஸ்லைடுகளிலும் பயன்படுத்து
+Slide numbers|Numeri diapositiva|Números de diapositiva|Foliennummern|स्लाइड संख्याएँ|ஸ்லைடு எண்கள்
+Footer text|Testo piè di pagina|Texto del pie|Fußzeilentext|पादलेख टेक्स्ट|அடிக்குறிப்பு உரை
+Skip the first slide|Salta la prima diapositiva|Omitir la primera diapositiva|Erste Folie auslassen|पहली स्लाइड छोड़ें|முதல் ஸ்லைடைத் தவிர்
+Footer and numbers|Piè di pagina e numeri|Pie y números|Fußzeile und Nummern|पादलेख और संख्याएँ|அடிக்குறிப்பும் எண்களும்
+Select what you want to animate first|Seleziona prima ciò che vuoi animare|Selecciona antes lo que quieres animar|Wählen Sie zuerst aus, was animiert werden soll|पहले वह चुनें जिसे ऐनिमेट करना है|முதலில் அசைவூட்ட வேண்டியதைத் தேர்ந்தெடுக்கவும்
+Give this object an animation first|Assegna prima un'animazione a questo oggetto|Asigna antes una animación a este objeto|Weisen Sie dem Objekt zuerst eine Animation zu|पहले इस ऑब्जेक्ट को ऐनिमेशन दें|முதலில் இந்தப் பொருளுக்கு அசைவூட்டம் கொடுக்கவும்
+Select one animated object first|Seleziona prima un oggetto animato|Selecciona antes un objeto animado|Wählen Sie zuerst ein animiertes Objekt aus|पहले एक ऐनिमेटेड ऑब्जेक्ट चुनें|முதலில் அசைவூட்டிய ஒரு பொருளைத் தேர்ந்தெடுக்கவும்
+Select one object to see its options.|Seleziona un oggetto per vederne le opzioni.|Selecciona un objeto para ver sus opciones.|Wählen Sie ein Objekt aus, um seine Optionen zu sehen.|विकल्प देखने के लिए एक ऑब्जेक्ट चुनें।|விருப்பங்களைக் காண ஒரு பொருளைத் தேர்ந்தெடுக்கவும்.
+Width|Larghezza|Ancho|Breite|चौड़ाई|அகலம்
+Height|Altezza|Alto|Höhe|ऊँचाई|உயரம்
+Rotation|Rotazione|Rotación|Drehung|घुमाव|சுழற்சி
+Opacity %|Opacità %|Opacidad %|Deckkraft %|अपारदर्शिता %|ஒளிபுகாமை %
+Line width|Spessore linea|Grosor de línea|Linienstärke|रेखा की मोटाई|கோட்டின் தடிமன்
+Corner radius|Raggio angoli|Radio de esquina|Eckenradius|कोने की गोलाई|மூலை வளைவு
+Text padding|Margine del testo|Margen del texto|Textabstand|टेक्स्ट की पैडिंग|உரை இடைவெளி
+Shadow|Ombra|Sombra|Schatten|छाया|நிழல்
+Dashed line|Linea tratteggiata|Línea discontinua|Gestrichelte Linie|डैश वाली रेखा|இடைவெளிக் கோடு
+Arrow at start|Freccia all'inizio|Flecha al inicio|Pfeil am Anfang|शुरू में तीर|தொடக்கத்தில் அம்பு
+Arrow at end|Freccia alla fine|Flecha al final|Pfeil am Ende|अंत में तीर|முடிவில் அம்பு
+Draw on the slide|Disegna sulla diapositiva|Dibujar en la diapositiva|Auf der Folie zeichnen|स्लाइड पर बनाएँ|ஸ்லைடில் வரை
+Laser pointer|Puntatore laser|Puntero láser|Laserpointer|लेज़र पॉइंटर|லேசர் சுட்டி
+Erase drawing|Cancella disegno|Borrar dibujo|Zeichnung löschen|चित्रांकन मिटाएँ|வரைந்ததை அழி
+Presenter view|Vista relatore|Vista del presentador|Referentenansicht|प्रस्तुतकर्ता दृश्य|வழங்குபவர் காட்சி
+Full screen|Schermo intero|Pantalla completa|Vollbild|पूर्ण स्क्रीन|முழுத் திரை
+End show|Termina presentazione|Terminar presentación|Präsentation beenden|शो समाप्त करें|காட்சியை முடி
+End of slide show. Click to exit.|Fine della presentazione. Fai clic per uscire.|Fin de la presentación. Haz clic para salir.|Ende der Präsentation. Zum Beenden klicken.|स्लाइड शो समाप्त। बाहर निकलने के लिए क्लिक करें।|ஸ்லைடு காட்சி முடிந்தது. வெளியேற கிளிக் செய்யவும்.
+The browser blocked the presenter window|Il browser ha bloccato la finestra del relatore|El navegador bloqueó la ventana del presentador|Der Browser hat das Referentenfenster blockiert|ब्राउज़र ने प्रस्तुतकर्ता विंडो रोक दी|உலாவி வழங்குபவர் சாளரத்தைத் தடுத்தது
+End of show|Fine della presentazione|Fin de la presentación|Ende der Präsentation|शो समाप्त|காட்சி முடிந்தது
+Step {} of {}|Passaggio {} di {}|Paso {} de {}|Schritt {} von {}|चरण {1} / {2}|படி {1} / {2}
+No notes for this slide.|Nessuna nota per questa diapositiva.|No hay notas para esta diapositiva.|Keine Notizen für diese Folie.|इस स्लाइड के लिए कोई नोट नहीं।|இந்த ஸ்லைடுக்குக் குறிப்புகள் இல்லை.
+Move this window to the big screen, then press the Full screen button|Sposta questa finestra sullo schermo grande, poi premi il pulsante Schermo intero|Mueve esta ventana a la pantalla grande y pulsa el botón Pantalla completa|Verschieben Sie dieses Fenster auf den großen Bildschirm und drücken Sie dann Vollbild|इस विंडो को बड़ी स्क्रीन पर ले जाएँ, फिर पूर्ण स्क्रीन बटन दबाएँ|இந்தச் சாளரத்தைப் பெரிய திரைக்கு நகர்த்தி, முழுத் திரை பொத்தானை அழுத்தவும்
+Select the object to copy formatting from|Seleziona l'oggetto da cui copiare il formato|Selecciona el objeto del que copiar el formato|Wählen Sie das Objekt aus, dessen Format kopiert werden soll|वह ऑब्जेक्ट चुनें जिसकी फ़ॉर्मेटिंग कॉपी करनी है|வடிவமைப்பை நகலெடுக்க வேண்டிய பொருளைத் தேர்ந்தெடுக்கவும்
+Vertical position|Posizione verticale|Posición vertical|Vertikale Position|ऊर्ध्वाधर स्थिति|செங்குத்து நிலை
+Drawing|Disegno|Dibujo|Zeichnung|ड्रॉइंग|வரைதல்
+Arrange|Disponi|Organizar|Anordnen|व्यवस्थित करें|அடுக்கு
+Align top|Allinea in alto|Alinear arriba|Oben ausrichten|ऊपर संरेखित करें|மேலே சீரமை
+Align middle|Allinea al centro verticale|Alinear en medio|Mittig ausrichten|मध्य में संरेखित करें|நடுவில் சீரமை
+Align bottom|Allinea in basso|Alinear abajo|Unten ausrichten|नीचे संरेखित करें|கீழே சீரமை
+Distribute horizontally|Distribuisci orizzontalmente|Distribuir horizontalmente|Horizontal verteilen|क्षैतिज रूप से बराबर बाँटें|கிடைமட்டமாகச் சமப்படுத்து
+Distribute vertically|Distribuisci verticalmente|Distribuir verticalmente|Vertikal verteilen|ऊर्ध्वाधर रूप से बराबर बाँटें|செங்குத்தாகச் சமப்படுத்து
+Shape fill|Riempimento forma|Relleno de forma|Fülleffekt|आकृति का भराव|வடிவ நிரப்பு
+Shape outline|Contorno forma|Contorno de forma|Formkontur|आकृति की रूपरेखा|வடிவ வெளிக்கோடு
+No outline|Nessun contorno|Sin contorno|Keine Kontur|कोई रूपरेखा नहीं|வெளிக்கோடு இல்லை
+Add|Aggiungi|Añadir|Hinzufügen|जोड़ें|சேர்
+Text box|Casella di testo|Cuadro de texto|Textfeld|टेक्स्ट बॉक्स|உரைப் பெட்டி
+Select some text to link first|Seleziona prima il testo da collegare|Selecciona antes el texto del enlace|Wählen Sie zuerst Text für den Link aus|पहले लिंक के लिए टेक्स्ट चुनें|முதலில் இணைக்க வேண்டிய உரையைத் தேர்ந்தெடுக்கவும்
+Slide size|Dimensioni diapositiva|Tamaño de diapositiva|Foliengröße|स्लाइड का आकार|ஸ்லைடு அளவு
+Widescreen (16:9)|Widescreen (16:9)|Panorámica (16:9)|Breitbild (16:9)|वाइडस्क्रीन (16:9)|அகலத்திரை (16:9)
+Standard (4:3)|Standard (4:3)|Estándar (4:3)|Standard (4:3)|मानक (4:3)|நிலையான (4:3)
+When this slide appears|Quando appare questa diapositiva|Cuando aparece esta diapositiva|Wenn diese Folie erscheint|जब यह स्लाइड आए|இந்த ஸ்லைடு தோன்றும்போது
+Apply to all|Applica a tutte|Aplicar a todas|Für alle übernehmen|सभी पर लागू करें|அனைத்திற்கும் பயன்படுத்து
+Transition applied to every slide|Transizione applicata a tutte le diapositive|Transición aplicada a todas las diapositivas|Übergang auf alle Folien angewendet|ट्रांज़िशन सभी स्लाइडों पर लागू हुआ|எல்லா ஸ்லைடுகளுக்கும் மாறுதல் பயன்படுத்தப்பட்டது
+Entrance|Entrata|Entrada|Eingang|प्रवेश|நுழைவு
+Start|Avvio|Inicio|Beginn|शुरुआत|தொடக்கம்
+On click|Al clic|Al hacer clic|Beim Klicken|क्लिक करने पर|கிளிக் செய்யும்போது
+With previous|Con precedente|Con la anterior|Mit vorheriger|पिछले के साथ|முந்தையதுடன்
+After previous|Dopo precedente|Después de la anterior|Nach vorheriger|पिछले के बाद|முந்தையதன் பின்
+Earlier|Prima|Antes|Früher|पहले|முன்பு
+Later|Dopo|Después|Später|बाद में|பின்பு
+Preview|Anteprima|Vista previa|Vorschau|पूर्वावलोकन|முன்னோட்டம்
+From the beginning|Dall'inizio|Desde el principio|Von Beginn an|शुरू से|தொடக்கத்திலிருந்து
+From this slide|Da questa diapositiva|Desde esta diapositiva|Ab dieser Folie|इस स्लाइड से|இந்த ஸ்லைடிலிருந்து
+PowerPoint presentation (.pptx)|Presentazione PowerPoint (.pptx)|Presentación de PowerPoint (.pptx)|PowerPoint-Präsentation (.pptx)|PowerPoint प्रस्तुति (.pptx)|PowerPoint விளக்கக்காட்சி (.pptx)
+PDF of slides (through Print)|PDF delle diapositive (tramite Stampa)|PDF de diapositivas (mediante Imprimir)|PDF der Folien (über Drucken)|स्लाइडों का PDF (प्रिंट के ज़रिए)|ஸ்லைடுகளின் PDF (அச்சு வழியாக)
+PDF of slides with notes|PDF delle diapositive con note|PDF de diapositivas con notas|PDF der Folien mit Notizen|नोट्स सहित स्लाइडों का PDF|குறிப்புகளுடன் ஸ்லைடுகளின் PDF
+Plain|Semplice|Sencillo|Schlicht|सादा|எளிய
+Ink|Inchiostro|Tinta|Tinte|स्याही|மை
+Brick|Mattone|Ladrillo|Ziegel|ईंट|செங்கல்
+Forest|Foresta|Bosque|Wald|वन|காடு
+Paper|Carta|Papel|Papier|काग़ज़|காகிதம்
+Slate|Ardesia|Pizarra|Schiefer|स्लेट|கற்பலகை
+rect|rettangolo|rectángulo|Rechteck|आयत|செவ்வகம்
+round rect|rettangolo arrotondato|rectángulo redondeado|abgerundetes Rechteck|गोल कोनों वाला आयत|வளைந்த செவ்வகம்
+ellipse|ellisse|elipse|Ellipse|दीर्घवृत्त|நீள்வட்டம்
+triangle|triangolo|triángulo|Dreieck|त्रिभुज|முக்கோணம்
+rt triangle|triangolo rettangolo|triángulo rectángulo|rechtwinkliges Dreieck|समकोण त्रिभुज|செங்கோண முக்கோணம்
+diamond|rombo|rombo|Raute|समचतुर्भुज|சாய்சதுரம்
+parallelogram|parallelogramma|paralelogramo|Parallelogramm|समांतर चतुर्भुज|இணைகரம்
+trapezoid|trapezio|trapecio|Trapez|समलंब|சரிவகம்
+pentagon|pentagono|pentágono|Fünfeck|पंचभुज|ஐங்கோணம்
+hexagon|esagono|hexágono|Sechseck|षट्भुज|அறுகோணம்
+octagon|ottagono|octágono|Achteck|अष्टभुज|எண்கோணம்
+plus|più|más|Plus|जोड़ का चिह्न|கூட்டல் குறி
+star5|stella|estrella|Stern|तारा|நட்சத்திரம்
+right arrow|freccia destra|flecha derecha|Pfeil rechts|दायाँ तीर|வலது அம்பு
+left arrow|freccia sinistra|flecha izquierda|Pfeil links|बायाँ तीर|இடது அம்பு
+up arrow|freccia su|flecha arriba|Pfeil oben|ऊपर तीर|மேல் அம்பு
+down arrow|freccia giù|flecha abajo|Pfeil unten|नीचे तीर|கீழ் அம்பு
+left right arrow|freccia sinistra-destra|flecha izquierda y derecha|Pfeil links-rechts|बाएँ-दाएँ तीर|இரு திசை அம்பு
+chevron|gallone|cheurón|Winkel|शेवरॉन|கூர் பட்டை
+home plate|freccia a pentagono|flecha pentagonal|Pfeil-Fünfeck|पंचकोणीय तीर|ஐங்கோண அம்பு
+wedge round rect callout|fumetto|bocadillo|Sprechblase|संवाद बुलबुला|பேச்சுக் குமிழி
+heart|cuore|corazón|Herz|दिल|இதயம்
+cloud|nuvola|nube|Wolke|बादल|மேகம்
+donut|anello|anillo|Ring|छल्ला|வளையம்
+can|cilindro|cilindro|Zylinder|बेलन|உருளை

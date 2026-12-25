@@ -1,0 +1,215 @@
+# English|Italiano|Español|Deutsch|हिन्दी|தமிழ்
+Formulas|Formule|Fórmulas|Formeln|सूत्र|சூத்திரங்கள்
+Data|Dati|Datos|Daten|डेटा|தரவு
+Cell editor|Editor della cella|Editor de celda|Zelleneditor|सेल संपादक|கலத் திருத்தி
+Cell or name|Cella o nome|Celda o nombre|Zelle oder Name|सेल या नाम|கலம் அல்லது பெயர்
+Formula bar|Barra della formula|Barra de fórmulas|Formelleiste|सूत्र पट्टी|சூத்திரப் பட்டி
+Insert function|Inserisci funzione|Insertar función|Funktion einfügen|फ़ंक्शन डालें|செயற்கூறைச் செருகு
+General|Generale|General|Standard|सामान्य|பொது
+Average: {}|Media: {}|Promedio: {}|Mittelwert: {}|औसत: {}|சராசரி: {}
+Count: {}|Conteggio: {}|Recuento: {}|Anzahl: {}|गिनती: {}|எண்ணிக்கை: {}
+Min: {}|Min: {}|Mín.: {}|Min.: {}|न्यूनतम: {}|குறைந்தது: {}
+Max: {}|Max: {}|Máx.: {}|Max.: {}|अधिकतम: {}|அதிகம்: {}
+Sum: {}|Somma: {}|Suma: {}|Summe: {}|योग: {}|கூட்டுத்தொகை: {}
+Select cells to apply the format|Seleziona le celle a cui applicare il formato|Selecciona las celdas a las que aplicar el formato|Wählen Sie Zellen aus, um das Format anzuwenden|फ़ॉर्मेट लागू करने के लिए सेल चुनें|வடிவமைப்பைப் பயன்படுத்த கலங்களைத் தேர்ந்தெடுக்கவும்
+Filtered: {} of {} rows|Filtrate: {} righe su {}|Filtradas: {} de {} filas|Gefiltert: {} von {} Zeilen|फ़िल्टर: {2} में से {1} पंक्तियाँ|வடிகட்டியவை: {2} இல் {1} வரிசைகள்
+Ready|Pronto|Listo|Bereit|तैयार|தயார்
+There is no sheet called {}|Non esiste un foglio chiamato {}|No hay ninguna hoja llamada {}|Es gibt kein Blatt namens {}|{} नाम की कोई शीट नहीं है|{} என்ற தாள் இல்லை
+Named this range {}|Intervallo denominato {}|Rango nombrado {}|Bereich benannt: {}|इस रेंज का नाम {} रखा गया|இந்த வரம்பிற்கு {} எனப் பெயரிடப்பட்டது
+That is not a cell or a valid name|Non è una cella né un nome valido|No es una celda ni un nombre válido|Das ist weder eine Zelle noch ein gültiger Name|यह सेल या मान्य नाम नहीं है|அது கலமோ சரியான பெயரோ அல்ல
+Choose one of the values in the list|Scegli uno dei valori dell'elenco|Elige uno de los valores de la lista|Wählen Sie einen Wert aus der Liste|सूची में से कोई मान चुनें|பட்டியலில் உள்ள ஒரு மதிப்பைத் தேர்ந்தெடுக்கவும்
+Enter a number|Inserisci un numero|Introduce un número|Geben Sie eine Zahl ein|कोई संख्या लिखें|ஒரு எண்ணை உள்ளிடவும்
+Enter a number from {} up to {}|Inserisci un numero da {} a {}|Introduce un número de {} a {}|Geben Sie eine Zahl von {} bis {} ein|{} से {} तक की संख्या लिखें|{} முதல் {} வரையிலான எண்ணை உள்ளிடவும்
+Enter a number from {}|Inserisci un numero a partire da {}|Introduce un número a partir de {}|Geben Sie eine Zahl ab {} ein|{} या उससे बड़ी संख्या लिखें|{} அல்லது அதற்கு மேற்பட்ட எண்ணை உள்ளிடவும்
+Enter a number up to {}|Inserisci un numero fino a {}|Introduce un número hasta {}|Geben Sie eine Zahl bis {} ein|{} तक की संख्या लिखें|{} வரையிலான எண்ணை உள்ளிடவும்
+There is a problem with this formula. To enter it as text, start with an apostrophe.|C'è un problema con questa formula. Per inserirla come testo, inizia con un apostrofo.|Hay un problema con esta fórmula. Para introducirla como texto, empieza con un apóstrofo.|Mit dieser Formel stimmt etwas nicht. Beginnen Sie mit einem Apostroph, um sie als Text einzugeben.|इस सूत्र में कोई समस्या है। इसे टेक्स्ट के रूप में लिखने के लिए एपॉस्ट्रॉफ़ी से शुरू करें।|இந்தச் சூத்திரத்தில் சிக்கல் உள்ளது. உரையாக உள்ளிட, மேற்கோள் குறியுடன் (') தொடங்கவும்.
+Paste values only|Incolla solo valori|Pegar solo valores|Nur Werte einfügen|केवल मान पेस्ट करें|மதிப்புகளை மட்டும் ஒட்டு
+Paste formatting only|Incolla solo formattazione|Pegar solo formato|Nur Formatierung einfügen|केवल फ़ॉर्मेटिंग पेस्ट करें|வடிவமைப்பை மட்டும் ஒட்டு
+Paste transposed|Incolla trasposto|Pegar transpuesto|Transponiert einfügen|ट्रांसपोज़ करके पेस्ट करें|இடமாற்றி ஒட்டு
+Insert rows above|Inserisci righe sopra|Insertar filas arriba|Zeilen oberhalb einfügen|ऊपर पंक्तियाँ डालें|மேலே வரிசைகளைச் செருகு
+Insert columns left|Inserisci colonne a sinistra|Insertar columnas a la izquierda|Spalten links einfügen|बाएँ स्तंभ डालें|இடப்புறம் நெடுவரிசைகளைச் செருகு
+Insert rows|Inserisci righe|Insertar filas|Zeilen einfügen|पंक्तियाँ डालें|வரிசைகளைச் செருகு
+Insert columns|Inserisci colonne|Insertar columnas|Spalten einfügen|स्तंभ डालें|நெடுவரிசைகளைச் செருகு
+Delete rows|Elimina righe|Eliminar filas|Zeilen löschen|पंक्तियाँ हटाएँ|வரிசைகளை நீக்கு
+Delete columns|Elimina colonne|Eliminar columnas|Spalten löschen|स्तंभ हटाएँ|நெடுவரிசைகளை நீக்கு
+Clear contents|Cancella contenuto|Borrar contenido|Inhalte löschen|सामग्री साफ़ करें|உள்ளடக்கத்தை அழி
+Clear all|Cancella tutto|Borrar todo|Alles löschen|सब साफ़ करें|அனைத்தையும் அழி
+Column width…|Larghezza colonna…|Ancho de columna…|Spaltenbreite…|स्तंभ की चौड़ाई…|நெடுவரிசை அகலம்…
+Row height…|Altezza riga…|Alto de fila…|Zeilenhöhe…|पंक्ति की ऊँचाई…|வரிசை உயரம்…
+Fit column width|Adatta larghezza colonna|Ajustar ancho de columna|Spaltenbreite anpassen|स्तंभ की चौड़ाई फ़िट करें|நெடுவரிசை அகலத்தைப் பொருத்து
+Hide columns|Nascondi colonne|Ocultar columnas|Spalten ausblenden|स्तंभ छिपाएँ|நெடுவரிசைகளை மறை
+Show hidden columns|Mostra colonne nascoste|Mostrar columnas ocultas|Ausgeblendete Spalten anzeigen|छिपे स्तंभ दिखाएँ|மறைந்த நெடுவரிசைகளைக் காட்டு
+Hide rows|Nascondi righe|Ocultar filas|Zeilen ausblenden|पंक्तियाँ छिपाएँ|வரிசைகளை மறை
+Show hidden rows|Mostra righe nascoste|Mostrar filas ocultas|Ausgeblendete Zeilen anzeigen|छिपी पंक्तियाँ दिखाएँ|மறைந்த வரிசைகளைக் காட்டு
+Edit note…|Modifica nota…|Editar nota…|Notiz bearbeiten…|नोट बदलें…|குறிப்பைத் திருத்து…
+Add note…|Aggiungi nota…|Añadir nota…|Notiz hinzufügen…|नोट जोड़ें…|குறிப்பைச் சேர்…
+Note|Nota|Nota|Notiz|नोट|குறிப்பு
+Text (leave empty to remove)|Testo (lascia vuoto per rimuovere)|Texto (vacío para quitar)|Text (leer lassen zum Entfernen)|टेक्स्ट (हटाने के लिए खाली छोड़ें)|உரை (நீக்க காலியாக விடவும்)
+Address (leave empty to remove)|Indirizzo (lascia vuoto per rimuovere)|Dirección (vacía para quitar)|Adresse (leer lassen zum Entfernen)|पता (हटाने के लिए खाली छोड़ें)|முகவரி (நீக்க காலியாக விடவும்)
+Ctrl+click the cell to open the link.|Ctrl+clic sulla cella per aprire il collegamento.|Ctrl+clic en la celda para abrir el enlace.|Ctrl+Klick auf die Zelle öffnet den Link.|लिंक खोलने के लिए सेल पर Ctrl+क्लिक करें।|இணைப்பைத் திறக்க கலத்தில் Ctrl+கிளிக் செய்யவும்.
+Number format…|Formato numero…|Formato de número…|Zahlenformat…|संख्या फ़ॉर्मेट…|எண் வடிவம்…
+That selection is too large to copy|La selezione è troppo grande da copiare|La selección es demasiado grande para copiarla|Die Auswahl ist zum Kopieren zu groß|यह चयन कॉपी करने के लिए बहुत बड़ा है|அந்தத் தேர்வு நகலெடுக்க மிகப் பெரியது
+Select fewer rows or columns|Seleziona meno righe o colonne|Selecciona menos filas o columnas|Wählen Sie weniger Zeilen oder Spalten aus|कम पंक्तियाँ या स्तंभ चुनें|குறைவான வரிசைகள் அல்லது நெடுவரிசைகளைத் தேர்ந்தெடுக்கவும்
+Pixels|Pixel|Píxeles|Pixel|पिक्सेल|பிக்சல்கள்
+Add sheet|Aggiungi foglio|Añadir hoja|Blatt hinzufügen|शीट जोड़ें|தாளைச் சேர்
+Sheet|Foglio|Hoja|Blatt|शीट|தாள்
+Rename sheet|Rinomina foglio|Cambiar nombre de la hoja|Blatt umbenennen|शीट का नाम बदलें|தாளை மறுபெயரிடு
+Sheet names can have up to 31 characters and cannot contain \ / ? * [ ] :|I nomi dei fogli possono avere fino a 31 caratteri e non possono contenere \ / ? * [ ] :|Los nombres de hoja pueden tener hasta 31 caracteres y no pueden contener \ / ? * [ ] :|Blattnamen dürfen höchstens 31 Zeichen haben und \ / ? * [ ] : nicht enthalten|शीट के नाम में 31 तक वर्ण हो सकते हैं और \ / ? * [ ] : नहीं हो सकते|தாளின் பெயரில் 31 எழுத்துகள் வரை இருக்கலாம்; \ / ? * [ ] : இருக்கக்கூடாது
+There is already a sheet with that name|Esiste già un foglio con questo nome|Ya existe una hoja con ese nombre|Es gibt bereits ein Blatt mit diesem Namen|इस नाम की शीट पहले से है|அந்தப் பெயரில் ஏற்கனவே ஒரு தாள் உள்ளது
+Move left|Sposta a sinistra|Mover a la izquierda|Nach links verschieben|बाएँ ले जाएँ|இடப்புறம் நகர்த்து
+Move right|Sposta a destra|Mover a la derecha|Nach rechts verschieben|दाएँ ले जाएँ|வலப்புறம் நகர்த்து
+Tab colour…|Colore scheda…|Color de pestaña…|Registerfarbe…|टैब का रंग…|தாவல் நிறம்…
+No colour|Nessun colore|Sin color|Keine Farbe|कोई रंग नहीं|நிறம் இல்லை
+Delete sheet|Elimina foglio|Eliminar hoja|Blatt löschen|शीट हटाएँ|தாளை நீக்கு
+“{}” and everything on it will be deleted. You can undo this.|“{}” e tutto il suo contenuto verranno eliminati. Puoi annullare l'operazione.|“{}” y todo su contenido se eliminarán. Puedes deshacerlo.|„{}“ und der gesamte Inhalt werden gelöscht. Sie können das rückgängig machen.|“{}” और उस पर मौजूद सब कुछ हटा दिया जाएगा। आप इसे पूर्ववत कर सकते हैं।|“{}” மற்றும் அதிலுள்ள அனைத்தும் நீக்கப்படும். இதைச் செயல்தவிர்க்கலாம்.
+Unmerge the cells in this range before sorting|Separa le celle unite in questo intervallo prima di ordinare|Separa las celdas combinadas de este rango antes de ordenar|Heben Sie vor dem Sortieren den Zellverbund in diesem Bereich auf|क्रम लगाने से पहले इस रेंज के मिले हुए सेल अलग करें|வரிசைப்படுத்தும் முன் இந்த வரம்பின் ஒன்றிணைந்த கலங்களைப் பிரிக்கவும்
+Column {}|Colonna {}|Columna {}|Spalte {}|स्तंभ {}|நெடுவரிசை {}
+A to Z, smallest first|A-Z, dal più piccolo|A-Z, menor primero|A–Z, kleinste zuerst|A से Z, सबसे छोटा पहले|A முதல் Z, சிறியது முதலில்
+Z to A, largest first|Z-A, dal più grande|Z-A, mayor primero|Z–A, größte zuerst|Z से A, सबसे बड़ा पहले|Z முதல் A, பெரியது முதலில்
+Sort|Ordina|Ordenar|Sortieren|क्रम लगाएँ|வரிசைப்படுத்து
+Sort by|Ordina per|Ordenar por|Sortieren nach|इसके अनुसार क्रम|இதன்படி வரிசைப்படுத்து
+Then by|Poi per|Luego por|Dann nach|फिर इसके अनुसार|பின்னர் இதன்படி
+My data has headers|I dati hanno intestazioni|Mis datos tienen encabezados|Daten haben Überschriften|मेरे डेटा में शीर्षक हैं|என் தரவில் தலைப்புகள் உள்ளன
+Search|Cerca|Buscar|Suchen|खोजें|தேடு
+Search values|Cerca valori|Buscar valores|Werte suchen|मान खोजें|மதிப்புகளைத் தேடு
+Search functions|Cerca funzioni|Buscar funciones|Funktionen suchen|फ़ंक्शन खोजें|செயற்கூறுகளைத் தேடு
+Sort A to Z|Ordina A-Z|Ordenar A-Z|A–Z sortieren|A से Z क्रम|A முதல் Z வரிசை
+Sort Z to A|Ordina Z-A|Ordenar Z-A|Z–A sortieren|Z से A क्रम|Z முதல் A வரிசை
+Data validation|Convalida dati|Validación de datos|Datenüberprüfung|डेटा सत्यापन|தரவுச் சரிபார்ப்பு
+Applies to {}|Si applica a {}|Se aplica a {}|Gilt für {}|{} पर लागू|{} க்குப் பொருந்தும்
+Allow|Consenti|Permitir|Zulassen|अनुमति दें|அனுமதி
+Anything|Qualsiasi valore|Cualquier valor|Alles|कुछ भी|எதுவும்
+A value from a list|Un valore da un elenco|Un valor de una lista|Einen Wert aus einer Liste|सूची में से एक मान|பட்டியலிலிருந்து ஒரு மதிப்பு
+A number in a range|Un numero in un intervallo|Un número en un intervalo|Eine Zahl in einem Bereich|किसी सीमा में संख्या|வரம்பிற்குள் ஒரு எண்
+List items, separated by commas, or a range such as =E1:E5|Voci separate da virgole, o un intervallo come =E1:E5|Elementos separados por comas, o un rango como =E1:E5|Einträge durch Kommas getrennt oder ein Bereich wie =E1:E5|अल्पविराम से अलग की गई सूची, या =E1:E5 जैसी रेंज|காற்புள்ளியால் பிரிக்கப்பட்ட பட்டியல், அல்லது =E1:E5 போன்ற வரம்பு
+Minimum number|Numero minimo|Número mínimo|Kleinste Zahl|न्यूनतम संख्या|குறைந்தபட்ச எண்
+Maximum number|Numero massimo|Número máximo|Größte Zahl|अधिकतम संख्या|அதிகபட்ச எண்
+How many|Quanti|Cuántos|Wie viele|कितने|எத்தனை
+Formula for the top left cell, such as =$B2>100|Formula per la cella in alto a sinistra, ad esempio =$B2>100|Fórmula para la celda superior izquierda, como =$B2>100|Formel für die obere linke Zelle, z. B. =$B2>100|ऊपरी बाएँ सेल का सूत्र, जैसे =$B2>100|மேல் இடது கலத்திற்கான சூத்திரம், எ.கா. =$B2>100
+Value|Valore|Valor|Wert|मान|மதிப்பு
+And|E|Y|Und|और|மற்றும்
+Format|Formato|Formato|Format|फ़ॉर्मेट|வடிவம்
+Light red fill, dark red text|Sfondo rosso chiaro, testo rosso scuro|Relleno rojo claro, texto rojo oscuro|Hellrote Füllung, dunkelroter Text|हल्का लाल भराव, गहरा लाल टेक्स्ट|வெளிர் சிவப்பு நிரப்பு, அடர் சிவப்பு உரை
+Yellow fill, dark yellow text|Sfondo giallo, testo giallo scuro|Relleno amarillo, texto amarillo oscuro|Gelbe Füllung, dunkelgelber Text|पीला भराव, गहरा पीला टेक्स्ट|மஞ்சள் நிரப்பு, அடர் மஞ்சள் உரை
+Green fill, dark green text|Sfondo verde, testo verde scuro|Relleno verde, texto verde oscuro|Grüne Füllung, dunkelgrüner Text|हरा भराव, गहरा हरा टेक्स्ट|பச்சை நிரப்பு, அடர் பச்சை உரை
+Bold text|Testo in grassetto|Texto en negrita|Fetter Text|बोल्ड टेक्स्ट|தடித்த உரை
+Highlight cells|Evidenzia celle|Resaltar celdas|Zellen hervorheben|सेल हाइलाइट करें|கலங்களைத் தனிப்படுத்து
+Greater than…|Maggiore di…|Mayor que…|Größer als…|इससे बड़ा…|இதைவிடப் பெரியது…
+Less than…|Minore di…|Menor que…|Kleiner als…|इससे छोटा…|இதைவிடச் சிறியது…
+Between…|Compreso tra…|Entre…|Zwischen…|इनके बीच…|இவற்றுக்கு இடையே…
+Equal to…|Uguale a…|Igual a…|Gleich…|इसके बराबर…|இதற்குச் சமம்…
+Text containing…|Testo contenente…|Texto que contiene…|Text enthält…|यह टेक्स्ट शामिल है…|இந்த உரையைக் கொண்டது…
+Duplicate values…|Valori duplicati…|Valores duplicados…|Doppelte Werte…|डुप्लिकेट मान…|நகல் மதிப்புகள்…
+Top items…|Valori più alti…|Valores superiores…|Oberste Werte…|शीर्ष मान…|உயர்ந்த மதிப்புகள்…
+Bottom items…|Valori più bassi…|Valores inferiores…|Unterste Werte…|सबसे नीचे के मान…|குறைந்த மதிப்புகள்…
+Above average…|Sopra la media…|Por encima del promedio…|Über dem Mittelwert…|औसत से ऊपर…|சராசரிக்கு மேல்…
+Using a formula…|Con una formula…|Con una fórmula…|Mit einer Formel…|सूत्र के उपयोग से…|சூத்திரத்தைப் பயன்படுத்தி…
+Scales|Scale|Escalas|Skalen|स्केल|அளவுகோல்கள்
+Colour scale, high is green|Scala di colori, alto verde|Escala de color, alto en verde|Farbskala, hoch ist grün|रंग स्केल, अधिक हरा|நிற அளவுகோல், அதிகம் பச்சை
+Colour scale, high is red|Scala di colori, alto rosso|Escala de color, alto en rojo|Farbskala, hoch ist rot|रंग स्केल, अधिक लाल|நிற அளவுகோல், அதிகம் சிவப்பு
+Data bars|Barre dei dati|Barras de datos|Datenbalken|डेटा पट्टियाँ|தரவுப் பட்டைகள்
+Clear rules from selection|Cancella regole dalla selezione|Borrar reglas de la selección|Regeln in Auswahl löschen|चयन से नियम हटाएँ|தேர்விலிருந்து விதிகளை அழி
+Clear rules from sheet|Cancella regole dal foglio|Borrar reglas de la hoja|Regeln im Blatt löschen|शीट से नियम हटाएँ|தாளிலிருந்து விதிகளை அழி
+Click inside a table that has a header row first|Fai prima clic in una tabella con riga di intestazione|Haz clic antes en una tabla con fila de encabezado|Klicken Sie zuerst in eine Tabelle mit Überschriftenzeile|पहले शीर्षक पंक्ति वाली तालिका में क्लिक करें|முதலில் தலைப்பு வரிசை உள்ள அட்டவணைக்குள் கிளிக் செய்யவும்
+Summary table|Tabella riepilogativa|Tabla de resumen|Übersichtstabelle|सारांश तालिका|சுருக்க அட்டவணை
+Summarises {} on a new sheet. Run it again if the data changes.|Riepiloga {} in un nuovo foglio. Ripeti se i dati cambiano.|Resume {} en una hoja nueva. Repítelo si cambian los datos.|Fasst {} auf einem neuen Blatt zusammen. Bei geänderten Daten erneut ausführen.|{} का सारांश नई शीट पर बनाता है। डेटा बदलने पर इसे फिर चलाएँ।|{} ஐப் புதிய தாளில் சுருக்குகிறது. தரவு மாறினால் மீண்டும் இயக்கவும்.
+Values|Valori|Valores|Werte|मान|மதிப்புகள்
+Summarise by|Riepiloga per|Resumir por|Zusammenfassen nach|सारांश का तरीका|சுருக்கும் முறை
+Sum|Somma|Suma|Summe|योग|கூட்டுத்தொகை
+Count|Conteggio|Recuento|Anzahl|गिनती|எண்ணிக்கை
+Average|Media|Promedio|Mittelwert|औसत|சராசரி
+Maximum|Massimo|Máximo|Maximum|अधिकतम|அதிகபட்சம்
+Minimum|Minimo|Mínimo|Minimum|न्यूनतम|குறைந்தபட்சம்
+Create|Crea|Crear|Erstellen|बनाएँ|உருவாக்கு
+Match whole cell|Intera cella|Celda completa|Ganze Zelle|पूरा सेल मिलाएँ|முழுக் கலம் பொருத்து
+Replaced in {} cells|Sostituito in {} celle|Reemplazado en {} celdas|In {} Zellen ersetzt|{} सेल में बदला गया|{} கலங்களில் மாற்றப்பட்டது
+Number|Numero|Número|Zahl|संख्या|எண்
+Currency|Valuta|Moneda|Währung|मुद्रा|நாணயம்
+Accounting|Contabilità|Contabilidad|Buchhaltung|लेखा|கணக்கியல்
+Short date|Data breve|Fecha corta|Datum, kurz|छोटी तारीख|குறுகிய தேதி
+Long date|Data estesa|Fecha larga|Datum, lang|लंबी तारीख|நீண்ட தேதி
+Time|Ora|Hora|Uhrzeit|समय|நேரம்
+Percentage|Percentuale|Porcentaje|Prozent|प्रतिशत|சதவீதம்
+Fraction|Frazione|Fracción|Bruch|भिन्न|பின்னம்
+Scientific|Scientifico|Científico|Wissenschaftlich|वैज्ञानिक|அறிவியல்
+Format code|Codice formato|Código de formato|Formatcode|फ़ॉर्मेट कोड|வடிவக் குறியீடு
+Green|Verde|Verde|Grün|हरा|பச்சை
+Blue|Blu|Azul|Blau|नीला|நீலம்
+Orange|Arancione|Naranja|Orange|नारंगी|ஆரஞ்சு
+Grey|Grigio|Gris|Grau|स्लेटी|சாம்பல்
+Edit chart…|Modifica grafico…|Editar gráfico…|Diagramm bearbeiten…|चार्ट बदलें…|விளக்கப்படத்தைத் திருத்து…
+Save as picture|Salva come immagine|Guardar como imagen|Als Bild speichern|चित्र के रूप में सहेजें|படமாகச் சேமி
+Select the cells to chart first|Seleziona prima le celle per il grafico|Selecciona antes las celdas para el gráfico|Wählen Sie zuerst die Zellen für das Diagramm aus|पहले चार्ट के लिए सेल चुनें|முதலில் விளக்கப்படத்திற்கான கலங்களைத் தேர்ந்தெடுக்கவும்
+Data range|Intervallo dati|Rango de datos|Datenbereich|डेटा रेंज|தரவு வரம்பு
+That data range is not valid|L'intervallo dati non è valido|El rango de datos no es válido|Dieser Datenbereich ist ungültig|यह डेटा रेंज मान्य नहीं है|அந்தத் தரவு வரம்பு சரியானதல்ல
+This sheet is empty|Questo foglio è vuoto|Esta hoja está vacía|Dieses Blatt ist leer|यह शीट खाली है|இந்தத் தாள் காலியாக உள்ளது
+No numbers to chart|Nessun numero per il grafico|No hay números para el gráfico|Keine Zahlen für das Diagramm|चार्ट के लिए कोई संख्या नहीं|விளக்கப்படத்திற்கு எண்கள் இல்லை
+Borders|Bordi|Bordes|Rahmen|बॉर्डर|எல்லைகள்
+All borders|Tutti i bordi|Todos los bordes|Alle Rahmen|सभी बॉर्डर|அனைத்து எல்லைகள்
+Outside borders|Bordi esterni|Bordes exteriores|Rahmen außen|बाहरी बॉर्डर|வெளி எல்லைகள்
+Thick outside borders|Bordi esterni spessi|Bordes exteriores gruesos|Dicke Rahmen außen|मोटे बाहरी बॉर्डर|தடித்த வெளி எல்லைகள்
+Bottom border|Bordo inferiore|Borde inferior|Rahmen unten|निचला बॉर्डर|கீழ் எல்லை
+Top border|Bordo superiore|Borde superior|Rahmen oben|ऊपरी बॉर्डर|மேல் எல்லை
+Top and double bottom|Superiore e doppio inferiore|Superior y doble inferior|Oben und doppelt unten|ऊपर और नीचे दोहरा|மேல் மற்றும் இரட்டைக் கீழ்
+Fill colour|Colore riempimento|Color de relleno|Füllfarbe|भराव का रंग|நிரப்பு நிறம்
+No fill|Nessun riempimento|Sin relleno|Keine Füllung|कोई भराव नहीं|நிரப்பு இல்லை
+Top align|Allinea in alto|Alinear arriba|Oben ausrichten|ऊपर संरेखित करें|மேலே சீரமை
+Middle align|Allinea al centro verticale|Alinear en medio|Mittig ausrichten|मध्य में संरेखित करें|நடுவில் சீரமை
+Bottom align|Allinea in basso|Alinear abajo|Unten ausrichten|नीचे संरेखित करें|கீழே சீரமை
+Merge and centre|Unisci e centra|Combinar y centrar|Verbinden und zentrieren|मिलाएँ और बीच में करें|ஒன்றிணைத்து மையப்படுத்து
+Merge across|Unisci per riga|Combinar por filas|Zeilenweise verbinden|पंक्तिवार मिलाएँ|வரிசைவாரியாக ஒன்றிணை
+Unmerge|Separa celle|Separar celdas|Verbund aufheben|अलग करें|பிரி
+More…|Altro…|Más…|Mehr…|और…|மேலும்…
+Custom|Personalizzato|Personalizado|Benutzerdefiniert|कस्टम|தனிப்பயன்
+Percent|Percentuale|Porcentaje|Prozent|प्रतिशत|சதவீதம்
+Thousands separator|Separatore migliaia|Separador de miles|Tausendertrennzeichen|हज़ार विभाजक|ஆயிரப் பிரிப்பான்
+More decimals|Più decimali|Más decimales|Mehr Dezimalstellen|और दशमलव|மேலும் தசமங்கள்
+Fewer decimals|Meno decimali|Menos decimales|Weniger Dezimalstellen|कम दशमलव|குறைவான தசமங்கள்
+Conditional formatting|Formattazione condizionale|Formato condicional|Bedingte Formatierung|सशर्त फ़ॉर्मेटिंग|நிபந்தனை வடிவமைப்பு
+Format as table|Formatta come tabella|Dar formato de tabla|Als Tabelle formatieren|तालिका के रूप में फ़ॉर्मेट करें|அட்டவணையாக வடிவமை
+AutoSum|Somma automatica|Autosuma|AutoSumme|स्वतः योग|தானியங்கிக் கூட்டல்
+Count numbers|Conta numeri|Contar números|Zahlen zählen|संख्याएँ गिनें|எண்களை எண்ணு
+Charts|Grafici|Gráficos|Diagramme|चार्ट|விளக்கப்படங்கள்
+Summarise data by group, like a pivot table|Riepiloga i dati per gruppo, come una tabella pivot|Resume los datos por grupo, como una tabla dinámica|Daten nach Gruppen zusammenfassen, wie eine Pivot-Tabelle|पिवट तालिका की तरह, समूह के अनुसार डेटा का सारांश|பைவட் அட்டவணை போல, குழுவாரியாகத் தரவைச் சுருக்கு
+Cell|Cella|Celda|Zelle|सेल|கலம்
+Today|Oggi|Hoy|Heute|आज|இன்று
+Library|Libreria|Biblioteca|Bibliothek|लाइब्रेरी|நூலகம்
+Logical|Logica|Lógica|Logik|तार्किक|தருக்கம்
+Lookup|Ricerca|Búsqueda|Nachschlagen|लुकअप|தேடல்
+Maths|Matematica|Matemáticas|Mathematik|गणित|கணிதம்
+Finance|Finanza|Finanzas|Finanzen|वित्त|நிதி
+Names|Nomi|Nombres|Namen|नाम|பெயர்கள்
+Name this range|Assegna nome all'intervallo|Asignar nombre al rango|Bereich benennen|इस रेंज को नाम दें|இந்த வரம்பிற்குப் பெயரிடு
+Name, used in formulas in place of {}|Nome, usato nelle formule al posto di {}|Nombre, usado en fórmulas en lugar de {}|Name, der in Formeln {} ersetzt|नाम, सूत्रों में {} की जगह इस्तेमाल होगा|பெயர், சூத்திரங்களில் {} க்குப் பதிலாகப் பயன்படும்
+Use letters, numbers and underscores, starting with a letter, and not a cell address|Usa lettere, numeri e trattini bassi, iniziando con una lettera; non un indirizzo di cella|Usa letras, números y guiones bajos, empezando por una letra; no una dirección de celda|Verwenden Sie Buchstaben, Zahlen und Unterstriche, beginnend mit einem Buchstaben, keine Zelladresse|अक्षर, संख्याएँ और अंडरस्कोर उपयोग करें, अक्षर से शुरू करें, और सेल का पता न हो|எழுத்துகள், எண்கள், அடிக்கோடுகளைப் பயன்படுத்தவும்; எழுத்தில் தொடங்கவும்; கல முகவரியாக இருக்கக்கூடாது
+Manage names|Gestisci nomi|Administrar nombres|Namen verwalten|नाम प्रबंधित करें|பெயர்களை நிர்வகி
+Delete name|Elimina nome|Eliminar nombre|Namen löschen|नाम हटाएँ|பெயரை நீக்கு
+Delete the name “{}”? Formulas that use it will show #NAME?.|Eliminare il nome “{}”? Le formule che lo usano mostreranno #NAME?.|¿Eliminar el nombre “{}”? Las fórmulas que lo usan mostrarán #NAME?.|Den Namen „{}“ löschen? Formeln, die ihn verwenden, zeigen dann #NAME?.|“{}” नाम हटाएँ? इसका उपयोग करने वाले सूत्र #NAME? दिखाएँगे।|“{}” என்ற பெயரை நீக்கவா? அதைப் பயன்படுத்தும் சூத்திரங்கள் #NAME? எனக் காட்டும்.
+No names yet|Ancora nessun nome|Aún no hay nombres|Noch keine Namen|अभी कोई नाम नहीं|இன்னும் பெயர்கள் இல்லை
+Calculate|Calcola|Calcular|Berechnen|गणना करें|கணக்கிடு
+Recalculate|Ricalcola|Recalcular|Neu berechnen|फिर से गणना करें|மீண்டும் கணக்கிடு
+Sort and filter|Ordina e filtra|Ordenar y filtrar|Sortieren und filtern|क्रम और फ़िल्टर|வரிசைப்படுத்தி வடிகட்டு
+Custom sort|Ordinamento personalizzato|Orden personalizado|Benutzerdefiniertes Sortieren|कस्टम क्रम|தனிப்பயன் வரிசை
+Filter|Filtro|Filtro|Filter|फ़िल्टर|வடிகட்டி
+Tools|Strumenti|Herramientas|Tools|उपकरण|கருவிகள்
+Remove duplicates|Rimuovi duplicati|Quitar duplicados|Duplikate entfernen|डुप्लिकेट हटाएँ|நகல்களை நீக்கு
+No duplicate rows found|Nessuna riga duplicata|No se encontraron filas duplicadas|Keine doppelten Zeilen gefunden|कोई डुप्लिकेट पंक्ति नहीं मिली|நகல் வரிசைகள் இல்லை
+Removed {} duplicate rows|Righe duplicate rimosse: {}|Filas duplicadas quitadas: {}|{} doppelte Zeilen entfernt|{} डुप्लिकेट पंक्तियाँ हटाई गईं|{} நகல் வரிசைகள் நீக்கப்பட்டன
+Text to columns|Testo in colonne|Texto en columnas|Text in Spalten|टेक्स्ट से स्तंभ|உரையை நெடுவரிசைகளாக்கு
+Split at|Dividi in base a|Dividir en|Trennen bei|यहाँ विभाजित करें|இதில் பிரி
+Comma|Virgola|Coma|Komma|अल्पविराम|காற்புள்ளி
+Semicolon|Punto e virgola|Punto y coma|Semikolon|अर्धविराम|அரைப்புள்ளி
+Space|Spazio|Espacio|Leerzeichen|रिक्त स्थान|இடைவெளி
+Hyphen|Trattino|Guion|Bindestrich|हाइफ़न|இணைப்புக்குறி
+Vertical bar|Barra verticale|Barra vertical|Senkrechter Strich|खड़ी रेखा|செங்குத்துக் கோடு
+Tab|Tabulazione|Tabulación|Tabulator|टैब|டேப்
+Window|Finestra|Ventana|Fenster|विंडो|சாளரம்
+Freeze panes|Blocca riquadri|Inmovilizar paneles|Fenster fixieren|पैन स्थिर करें|பலகங்களை நிலைநிறுத்து
+Freeze at the selected cell|Blocca alla cella selezionata|Inmovilizar en la celda seleccionada|An der ausgewählten Zelle fixieren|चुने हुए सेल पर स्थिर करें|தேர்ந்தெடுத்த கலத்தில் நிலைநிறுத்து
+Freeze top row|Blocca prima riga|Inmovilizar fila superior|Oberste Zeile fixieren|ऊपरी पंक्ति स्थिर करें|மேல் வரிசையை நிலைநிறுத்து
+Freeze first column|Blocca prima colonna|Inmovilizar primera columna|Erste Spalte fixieren|पहला स्तंभ स्थिर करें|முதல் நெடுவரிசையை நிலைநிறுத்து
+Unfreeze|Sblocca|Movilizar|Fixierung aufheben|स्थिरता हटाएँ|நிலைநிறுத்தலை நீக்கு
+Gridlines|Griglia|Líneas de cuadrícula|Gitternetzlinien|ग्रिड रेखाएँ|கட்டக் கோடுகள்
+Excel workbook (.xlsx)|Cartella di lavoro Excel (.xlsx)|Libro de Excel (.xlsx)|Excel-Arbeitsmappe (.xlsx)|Excel कार्यपुस्तिका (.xlsx)|Excel பணிப்புத்தகம் (.xlsx)
+This sheet as CSV (.csv)|Questo foglio come CSV (.csv)|Esta hoja como CSV (.csv)|Dieses Blatt als CSV (.csv)|यह शीट CSV के रूप में (.csv)|இந்தத் தாள் CSV ஆக (.csv)
+Examples: #,##0.00|Esempi: #,##0.00|Ejemplos: #,##0.00|Beispiele: #,##0.00|उदाहरण: #,##0.00|எடுத்துக்காட்டுகள்: #,##0.00

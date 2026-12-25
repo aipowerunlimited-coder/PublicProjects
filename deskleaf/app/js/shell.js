@@ -1,6 +1,6 @@
 'use strict';
 /* ===== App shell: home screen, document chrome, saving, opening ===== */
-const Apps = Object.create(null);   // filled in by word.js, excel.js, powerpoint.js
+const Apps = Object.create(null);   // filled in by word.js, excel.js, powerpoint.js, snap.js
 const Shell = {
   async start() {
     this.theme(localStorage.deskleafTheme || 'light');
@@ -26,17 +26,17 @@ const Shell = {
     if (!meta || !data || !Apps[meta.app]) { toast('That document is no longer on this computer.', true); location.hash = ''; return; }
     this.mount(meta, data);
   },
-  async create(app, data, name) { const meta = { id: uid(), app, name: name || 'Untitled ' + Apps[app].noun, mod: Date.now() }; await DB.put(meta, data); location.hash = meta.id; },
+  async create(app, data, name) { const meta = { id: uid(), app, name: name || Lang.tr('Untitled ' + Apps[app].noun), mod: Date.now() }; await DB.put(meta, data); location.hash = meta.id; },
 
   /* ---- home ---- */
   async home() {
     document.title = Apps[new URLSearchParams(location.search).get('app')]?.title || 'Deskleaf'; document.body.dataset.app = '';
     const all = (await DB.list().catch(() => [])).sort((a, b) => b.mod - a.mod); const own = new URLSearchParams(location.search).get('app'), first = Apps[own] ? own : ''; let filt = first || 'all', q = '';
-    const ago = t => { const d = new Date(t), n = new Date(); return d.toDateString() === n.toDateString() ? 'Today ' + d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : d.toLocaleDateString([], { day: 'numeric', month: 'short', year: d.getFullYear() === n.getFullYear() ? undefined : 'numeric' }); };
+    const ago = t => { const d = new Date(t), n = new Date(); return d.toDateString() === n.toDateString() ? 'Today ' + d.toLocaleTimeString(Lang.locale, { hour: 'numeric', minute: '2-digit' }) : d.toLocaleDateString(Lang.locale, { day: 'numeric', month: 'short', year: d.getFullYear() === n.getFullYear() ? undefined : 'numeric' }); };
     const more = d => [
       { label: 'Open in new window', icon: 'full', run: () => window.open(location.pathname + '#' + d.id, '_blank') },
       { label: 'Rename…', icon: 'pen', run: async () => { const n = await ask('Rename document', d.name); if (n?.trim()) { d.name = n.trim(); await DB.put(d); draw(); } } },
-      { label: 'Make a copy', icon: 'dup', run: async () => { const { fh, ...c } = d; Object.assign(c, { id: uid(), name: d.name + ' (copy)', mod: Date.now(), star: false }); await DB.put(c, await DB.data(d.id)); all.unshift(c); draw(); } }, '-',
+      { label: 'Make a copy', icon: 'dup', run: async () => { const { fh, ...c } = d; Object.assign(c, { id: uid(), name: d.name + Lang.tr(' (copy)'), mod: Date.now(), star: false }); await DB.put(c, await DB.data(d.id)); all.unshift(c); draw(); } }, '-',
       { label: 'Delete…', icon: 'trash', run: async () => { if (await confirmDlg('Delete document', `“${d.name}” will be permanently deleted from this app. Files you saved to disk are not affected.`)) { await DB.del(d.id); all.splice(all.indexOf(d), 1); draw(); } } }];
     const row = d => h('div', { class: 'drow' }, h('button', { class: 'dopen', onclick: () => location.hash = d.id }, h('span', { class: 'badge', 'data-app': d.app }, Apps[d.app].letter), h('span', { class: 'dn' }, d.name), h('span', { class: 'dt' }, Apps[d.app].title), h('time', {}, ago(d.mod))),
       h('button', { class: 'ib' + (d.star ? ' starred' : ''), title: d.star ? 'Remove from favourites' : 'Add to favourites', 'aria-label': 'Favourite', html: icon('star', 16), onclick: async () => { d.star = !d.star; await DB.put(d); draw(); } }),
@@ -45,12 +45,13 @@ const Shell = {
       const rows = all.filter(d => Apps[d.app] && (filt === 'all' || filt === d.app || filt === 'star' && d.star) && d.name.toLowerCase().includes(q.toLowerCase()));
       list.replaceChildren(...rows.length ? rows.map(row) : [h('div', { class: 'empty' }, all.length ? 'No documents match.' : 'Nothing here yet. Start something new above, or open a file from your computer.')]);
     };
-    const chips = h('div', { class: 'chips' }, [['all', 'All'], ['word', 'Documents'], ['excel', 'Spreadsheets'], ['ppt', 'Presentations'], ['star', 'Favourites']].map(([k, l]) => h('button', { class: k === filt ? 'on' : '', onclick: e => { filt = k; $$('button', chips).forEach(b => b.classList.toggle('on', b === e.currentTarget)); draw(); } }, l)));
+    const chips = h('div', { class: 'chips' }, [['all', 'All'], ['word', 'Documents'], ['excel', 'Spreadsheets'], ['ppt', 'Presentations'], ['snap', 'Snapshots'], ['star', 'Favourites']].map(([k, l]) => h('button', { class: k === filt ? 'on' : '', onclick: e => { filt = k; $$('button', chips).forEach(b => b.classList.toggle('on', b === e.currentTarget)); draw(); } }, l)));
     $('#app').replaceChildren(h('div', { class: 'home' },
       h('header', { class: 'htop' }, h('strong', {}, 'Deskleaf'), h('input', { type: 'search', placeholder: 'Search your documents', 'aria-label': 'Search your documents', oninput: e => { q = e.target.value; draw(); } }), h('button', { class: 'btn', onclick: () => this.pick() }, 'Open a file…'),
+        h('button', { class: 'btn', translate: 'no', title: 'Language', 'aria-label': 'Language: ' + Lang.names[Lang.code], onclick: e => popup(e.currentTarget, Object.entries(Lang.names).map(([c, n]) => ({ label: n, raw: true, on: c === Lang.code, run: () => Lang.set(c) }))) }, Lang.names[Lang.code] + ' ▾'),
         h('button', { class: 'ib', title: 'Backup and appearance', 'aria-label': 'Backup and appearance', html: icon('more'), onclick: e => popup(e.currentTarget, [{ label: 'Back up everything…', icon: 'download', run: () => this.backup() }, { label: 'Restore a backup…', icon: 'open', run: () => this.restore() }, '-', { label: 'Light / dark', icon: 'moon', run: () => this.toggleTheme() }, '-', { label: 'Check for updates (version ' + Update.version + ')', icon: 'download', run: () => Update.check(true) }]) })),
-      h('main', {}, h('section', { class: 'starts' }, ['word', 'excel', 'ppt'].sort((a, b) => (b === first) - (a === first)).map(a => h('div', { class: 'start', 'data-app': a }, h('button', { class: 'sbig', onclick: () => this.create(a, Apps[a].templates[0].make()) }, h('span', { class: 'badge' }, Apps[a].letter), h('span', {}, h('b', {}, Apps[a].title), h('small', {}, 'New blank ' + Apps[a].noun))),
-        h('div', { class: 'tpls' }, Apps[a].templates.slice(1).map(t => h('button', { onclick: () => this.create(a, t.make(), t.name) }, t.name)))))),
+      h('main', {}, h('section', { class: 'starts' }, ['word', 'excel', 'ppt', 'snap'].sort((a, b) => (b === first) - (a === first)).map(a => h('div', { class: 'start', 'data-app': a }, h('button', { class: 'sbig', onclick: () => Apps[a].start ? Apps[a].start() : this.create(a, Apps[a].templates[0].make()) }, h('span', { class: 'badge' }, Apps[a].letter), h('span', {}, h('b', {}, Apps[a].title), h('small', {}, Apps[a].small || 'New blank ' + Apps[a].noun))),
+        h('div', { class: 'tpls' }, Apps[a].templates.slice(1).map(t => h('button', { onclick: () => t.run ? t.run() : this.create(a, t.make(), Lang.tr(t.name)) }, t.name)))))),
         h('section', {}, h('div', { class: 'lhead' }, h('h1', {}, 'Your documents'), chips), list))));
     draw();
   },
@@ -67,7 +68,7 @@ const Shell = {
   },
   fileMenu(at) {
     const A = this.app, N = Apps[this.meta.app];
-    popup(at, [{ label: 'New blank ' + N.noun, icon: 'file', run: () => this.create(this.meta.app, N.templates[0].make()) }, { label: 'Open a file…', icon: 'open', key: 'Ctrl+O', run: () => this.pick() }, { label: 'Make a copy', icon: 'dup', run: () => this.create(this.meta.app, structuredClone(A.getData()), this.meta.name + ' (copy)') }, '-',
+    popup(at, [{ label: 'New blank ' + N.noun, icon: 'file', run: () => this.create(this.meta.app, N.templates[0].make()) }, { label: 'Open a file…', icon: 'open', key: 'Ctrl+O', run: () => this.pick() }, { label: 'Make a copy', icon: 'dup', run: () => this.create(this.meta.app, structuredClone(A.getData()), this.meta.name + Lang.tr(' (copy)')) }, '-',
     { label: 'Save to a file', icon: 'save', key: 'Ctrl+S', run: () => this.save() }, { head: 'Save as' }, ...A.exports.map((x, i) => ({ label: x.label, icon: 'download', run: () => x.run ? x.run() : this.save(i, true) })), '-',
     { label: 'Print or save as PDF', icon: 'print', key: 'Ctrl+P', run: () => A.print() }, '-', { label: 'Home', icon: 'home', run: () => location.hash = '' }]);
   },
@@ -91,7 +92,7 @@ const Shell = {
     } catch (e) { console.error(e); st.textContent = 'File not saved'; toast('The file could not be saved: ' + e.message, true); }
   },
   download(b, fn) { const u = URL.createObjectURL(b); h('a', { href: u, download: fn }).click(); setTimeout(() => URL.revokeObjectURL(u), 30000); },
-  async pick() { const f = await pickFile('.docx,.xlsx,.pptx,.txt,.html,.htm,.csv,.tsv,.json'); if (f) this.openFile(f); },
+  async pick() { const f = await pickFile('.docx,.xlsx,.pptx,.txt,.html,.htm,.csv,.tsv,.json,.png,.jpg,.jpeg,.webp,.gif,.bmp,.mp4,.webm'); if (f) this.openFile(f); },
   async openFile(f) {
     const ext = f.name.split('.').pop().toLowerCase(), name = f.name.replace(/\.[^.]+$/, ''); if (ext === 'json') return this.restore(f); toast('Opening ' + f.name + '…');
     try {
@@ -100,8 +101,8 @@ const Shell = {
     } catch (e) { console.error(e); toast('Could not open ' + f.name + ': ' + e.message, true); }
   },
   async backup() {
-    const docs = []; for (const m of await DB.list()) { const { fh, ...meta } = m; docs.push({ meta, data: await DB.data(m.id) }); }
-    this.download(new Blob([JSON.stringify({ trio: 1, docs })], { type: 'application/json' }), 'Deskleaf backup ' + new Date().toISOString().slice(0, 10) + '.json'); toast('Backed up ' + docs.length + ' documents');
+    const docs = []; let films = 0; for (const m of await DB.list()) { const { fh, ...meta } = m, data = await DB.data(m.id); if (data?.kind === 'rec') films++; else docs.push({ meta, data }); }
+    this.download(new Blob([JSON.stringify({ trio: 1, docs })], { type: 'application/json' }), 'Deskleaf backup ' + new Date().toISOString().slice(0, 10) + '.json'); toast('Backed up ' + docs.length + ' documents'); if (films) dialog({ title: 'Recordings are not in the backup', body: h('p', {}, 'Videos are too large for the backup file. Open each recording and choose Save the video.'), cancel: null });
   },
   async restore(f) {
     f ||= await pickFile('.json'); if (!f) return; let j; try { j = JSON.parse(await f.text()); } catch { }

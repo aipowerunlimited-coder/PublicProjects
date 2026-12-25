@@ -4,29 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Free documents, spreadsheets and presentations that stay on your computer. Opens Word, Excel and PowerPoint files.">
+<meta name="description" content="Free documents, spreadsheets, presentations, snapshots and screen recordings that stay on your computer. Opens Word, Excel and PowerPoint files.">
 <meta name="theme-color" content="#1f5c46">
-<title>Deskleaf: free documents, spreadsheets and slides</title>
+<title>Deskleaf: free documents, spreadsheets, slides and snapshots</title>
 <link rel="icon" href="icons/icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header><img src="icons/icon-192.png" alt="" width="36" height="36"><strong>Deskleaf</strong><a href="app/">Open without installing</a></header>
+<header><img src="icons/icon-192.png" alt="" width="36" height="36"><strong>Deskleaf</strong><select id="lang" aria-label="Language"></select><a href="app/">Open without installing</a></header>
 <main>
 <section class="hero">
 <div>
-<h1>Documents, spreadsheets and slides, free on your computer</h1>
+<h1>Documents, spreadsheets, slides and snapshots, free on your computer</h1>
 <p>Deskleaf opens and saves Word, Excel and PowerPoint files. There is no account, and your files are never uploaded.</p>
 <button id="install">Install Deskleaf</button>
 <p id="how" role="status"></p>
+<p class="win">Made for Windows PCs, not tested on other devices.</p>
 </div>
-<img src="icons/screen.png" alt="Deskleaf home screen with Writer, Sheets and Slides" width="1280" height="720">
+<img src="icons/screen.png" alt="Deskleaf home screen with Writer, Sheets, Slides and Snap" width="1280" height="720">
 </section>
-<section class="three">
+<section class="tools">
 <div><h2>Writer</h2><p>Letters, reports and r&eacute;sum&eacute;s, with tables, pictures, page numbers and a table of contents.</p></div>
 <div><h2>Sheets</h2><p>Budgets and lists, with 239 functions, charts, sorting and filters.</p></div>
 <div><h2>Slides</h2><p>Presentations with themes, animations and a presenter view.</p></div>
+<div><h2>Snap</h2><p>Pictures of your screen with arrows, text and blur, and screen recordings with sound.</p></div>
 </section>
 <section>
 <h2>How to install</h2>
@@ -41,13 +43,15 @@
 <dl>
 <dt>Updates</dt><dd>Deskleaf updates itself when you are online, including security fixes. It never interrupts an open document.</dd>
 <dt>Your files</dt><dd>Work is saved automatically inside your browser. Press Ctrl+S to save a real file. Clearing your browser&rsquo;s site data deletes the automatic copies.</dd>
+<dt>Screen pictures</dt><dd>Your browser asks each time what to share, and nothing leaves your computer. To hide private details, use Cover up rather than Blur.</dd>
 <dt>What it does not do</dt><dd>Macros, tracked changes, footnotes, equations, editing together, and older .doc, .xls and .ppt files. Complex files can lose some formatting, so keep the original.</dd>
 <dt>Removing it</dt><dd>Save the files you want to keep. Then right-click Deskleaf in the Start menu and choose Uninstall.</dd>
 </dl>
 </section>
 </main>
-<footer><p>Free to use and share unmodified, with no warranty. <a id="repo" href="https://github.com/__REPO__">Source code and problem reports</a></p>
-<p>Deskleaf is not made by, endorsed by or connected with Microsoft. Word, Excel and PowerPoint are trademarks of Microsoft.</p></footer>
+<footer><img src="icons/tm.png" alt="TM" width="72" height="72"><p>Free to use and share unmodified, with no warranty. <a id="repo" href="https://github.com/__REPO__">Source code and problem reports</a></p>
+<p>Deskleaf is an independent project, not connected with or endorsed by any company. Word, Excel and PowerPoint are trademarks of Microsoft.</p></footer>
+<script src="site-lang.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

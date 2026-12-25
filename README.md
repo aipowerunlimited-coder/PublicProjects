@@ -4,11 +4,12 @@ Free software that anyone can use, read and download.
 
 | Project | What it is | Get it |
 | --- | --- | --- |
-| [Deskleaf](deskleaf/) | Documents, spreadsheets and presentations that stay on your computer | [Install page](https://aipowerunlimited-coder.github.io/PublicProjects/deskleaf/) |
+| [Deskleaf](deskleaf/) | Documents, spreadsheets, presentations, snapshots and screen recordings that stay on your computer | [Install page](https://aipowerunlimited-coder.github.io/PublicProjects/deskleaf/) |
 
 ## Install Deskleaf
 
 Deskleaf installs from its web page, not from the files listed above.
+It is made for Windows PCs and not tested on other devices.
 
 1. Open **Microsoft Edge** or **Google Chrome**. Browsers built into other programs cannot install apps.
 2. Go to <https://aipowerunlimited-coder.github.io/PublicProjects/deskleaf/>

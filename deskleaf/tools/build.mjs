@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 const out = '_site'; rmSync(out, { recursive: true, force: true }); mkdirSync(out);
-for (const f of ['index.html', 'site.css', 'site.js', 'sw.js', 'manifest.webmanifest', 'app', 'icons']) cpSync(f, join(out, f), { recursive: true });
+for (const f of ['index.html', 'site.css', 'site-lang.js', 'site.js', 'sw.js', 'manifest.webmanifest', 'app', 'icons']) cpSync(f, join(out, f), { recursive: true });
 const walk = d => readdirSync(d).flatMap(f => statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]);
 const all = () => walk(out).map(f => relative(out, f).replaceAll('\\', '/')).filter(f => f !== 'sw.js').sort();
 for (const f of all()) if (f.endsWith('.js')) execFileSync(process.execPath, ['--check', join(out, f)]);

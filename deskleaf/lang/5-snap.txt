@@ -1,0 +1,92 @@
+# Snapshots and recordings. English|Italiano|Español|Deutsch|हिन्दी|தமிழ்
+Snapshots|Istantanee|Capturas|Schnappschüsse|स्नैपशॉट|திரைப்பிடிப்புகள்
+Snapshot|Istantanea|Captura|Schnappschuss|स्नैपशॉट|திரைப்பிடிப்பு
+Untitled snapshot|Istantanea senza titolo|Captura sin título|Unbenannter Schnappschuss|शीर्षकहीन स्नैपशॉट|தலைப்பில்லா திரைப்பிடிப்பு
+New blank snapshot|Nuova istantanea vuota|Nueva captura en blanco|Neuer leerer Schnappschuss|नया खाली स्नैपशॉट|புதிய வெற்று திரைப்பிடிப்பு
+Take a snapshot|Scatta un'istantanea|Hacer una captura|Schnappschuss aufnehmen|स्नैपशॉट लें|திரைப்பிடிப்பு எடு
+Record the screen|Registra lo schermo|Grabar la pantalla|Bildschirm aufzeichnen|स्क्रीन रिकॉर्ड करें|திரையைப் பதிவு செய்
+Open a picture|Apri un'immagine|Abrir una imagen|Bild öffnen|चित्र खोलें|படத்தைத் திற
+Take a picture of your screen|Scatta un'immagine dello schermo|Haz una imagen de tu pantalla|Machen Sie ein Bild von Ihrem Bildschirm|अपनी स्क्रीन की तस्वीर लें|உங்கள் திரையைப் படம் எடுங்கள்
+You choose a screen, a window or a browser tab. Nothing is captured until you do.|Scegli uno schermo, una finestra o una scheda del browser. Prima di allora non viene catturato nulla.|Tú eliges una pantalla, una ventana o una pestaña del navegador. Hasta entonces no se captura nada.|Sie wählen einen Bildschirm, ein Fenster oder einen Browser-Tab. Vorher wird nichts aufgenommen.|आप स्क्रीन, विंडो या ब्राउज़र टैब चुनते हैं। उससे पहले कुछ भी कैप्चर नहीं होता।|திரை, சாளரம் அல்லது உலாவி தாவலை நீங்களே தேர்வு செய்கிறீர்கள். அதுவரை எதுவும் பிடிக்கப்படாது.
+You can also press Windows+Shift+S in any program, then Ctrl+V here.|Puoi anche premere Windows+Maiusc+S in qualsiasi programma e poi Ctrl+V qui.|También puedes pulsar Windows+Mayús+S en cualquier programa y luego Ctrl+V aquí.|Sie können auch in jedem Programm Windows+Umschalt+S und dann hier Strg+V drücken.|आप किसी भी प्रोग्राम में Windows+Shift+S और फिर यहाँ Ctrl+V भी दबा सकते हैं।|எந்த நிரலிலும் Windows+Shift+S அழுத்தி, பிறகு இங்கே Ctrl+V அழுத்தலாம்.
+Capture|Cattura|Capturar|Aufnahme|कैप्चर|பிடிப்பு
+Record|Registra|Grabar|Aufzeichnen|रिकॉर्ड|பதிவு செய்
+Delay|Ritardo|Retardo|Verzögerung|विलंब|தாமதம்
+No delay|Nessun ritardo|Sin retardo|Keine Verzögerung|कोई विलंब नहीं|தாமதம் இல்லை
+3 seconds|3 secondi|3 segundos|3 Sekunden|3 सेकंड|3 வினாடிகள்
+5 seconds|5 secondi|5 segundos|5 Sekunden|5 सेकंड|5 வினாடிகள்
+10 seconds|10 secondi|10 segundos|10 Sekunden|10 सेकंड|10 வினாடிகள்
+Mark up|Annota|Anotar|Markieren|चिह्न लगाएँ|குறியிடு
+Select|Seleziona|Seleccionar|Auswählen|चुनें|தேர்ந்தெடு
+Box|Riquadro|Recuadro|Rahmen|बॉक्स|பெட்டி
+Circle|Cerchio|Círculo|Kreis|वृत्त|வட்டம்
+Pen|Penna|Lápiz|Stift|पेन|பேனா
+Highlighter|Evidenziatore|Resaltador|Textmarker|हाइलाइटर|தனிப்படுத்தி
+Blur|Sfoca|Difuminar|Verpixeln|धुंधला करें|மங்கலாக்கு
+Cover up|Copri|Tapar|Abdecken|ढकें|மறை
+Colour|Colore|Color|Farbe|रंग|நிறம்
+Thickness|Spessore|Grosor|Stärke|मोटाई|தடிமன்
+Thin|Sottile|Fino|Dünn|पतला|மெல்லிய
+Medium|Medio|Medio|Mittel|मध्यम|நடுத்தரம்
+Thick|Spesso|Grueso|Dick|मोटा|தடித்த
+Crop|Ritaglia|Recortar|Zuschneiden|काटें|செதுக்கு
+Drag over the part you want to keep|Trascina sulla parte che vuoi tenere|Arrastra sobre la parte que quieres conservar|Ziehen Sie über den Teil, den Sie behalten möchten|जो हिस्सा रखना है उस पर खींचें|வைத்திருக்க வேண்டிய பகுதியின் மேல் இழுக்கவும்
+Whole picture|Immagine intera|Imagen completa|Ganzes Bild|पूरा चित्र|முழுப் படம்
+Use it|Usa|Usar|Verwenden|उपयोग करें|பயன்படுத்து
+Save picture|Salva immagine|Guardar imagen|Bild speichern|चित्र सहेजें|படத்தைச் சேமி
+In a new document|In un nuovo documento|En un documento nuevo|In neues Dokument|नए दस्तावेज़ में|புதிய ஆவணத்தில்
+On a new slide|Su una nuova diapositiva|En una diapositiva nueva|Auf neue Folie|नई स्लाइड पर|புதிய ஸ்லைடில்
+Picture (.png)|Immagine (.png)|Imagen (.png)|Bild (.png)|चित्र (.png)|படம் (.png)
+Smaller picture (.jpg)|Immagine più leggera (.jpg)|Imagen más ligera (.jpg)|Kleineres Bild (.jpg)|छोटा चित्र (.jpg)|சிறிய படம் (.jpg)
+Video (.mp4)|Video (.mp4)|Vídeo (.mp4)|Video (.mp4)|वीडियो (.mp4)|வீடியோ (.mp4)
+Video (.webm)|Video (.webm)|Vídeo (.webm)|Video (.webm)|वीडियो (.webm)|வீடியோ (.webm)
+Recording|Registrazione|Grabación|Aufzeichnung|रिकॉर्डिंग|பதிவு
+Picture of this moment|Immagine di questo momento|Imagen de este momento|Bild von diesem Moment|इस पल का चित्र|இந்தத் தருணத்தின் படம்
+Save the video|Salva il video|Guardar el vídeo|Video speichern|वीडियो सहेजें|வீடியோவைச் சேமி
+Record my voice with the microphone|Registra la mia voce con il microfono|Grabar mi voz con el micrófono|Meine Stimme mit dem Mikrofon aufnehmen|माइक्रोफ़ोन से मेरी आवाज़ रिकॉर्ड करें|என் குரலை மைக்ரோஃபோனில் பதிவு செய்
+Record the sound of the computer|Registra l'audio del computer|Grabar el sonido del equipo|Den Ton des Computers aufnehmen|कंप्यूटर की आवाज़ रिकॉर्ड करें|கணினியின் ஒலியைப் பதிவு செய்
+Next, choose what to share. To include the computer’s sound, also switch on the sound option there.|Poi scegli che cosa condividere. Per includere l'audio del computer, attiva anche lì l'opzione audio.|Después elige qué compartir. Para incluir el sonido del equipo, activa también allí la opción de sonido.|Wählen Sie danach, was geteilt wird. Für den Ton des Computers schalten Sie dort auch die Ton-Option ein.|इसके बाद चुनें कि क्या साझा करना है। कंप्यूटर की आवाज़ के लिए वहाँ ध्वनि का विकल्प भी चालू करें।|அடுத்து, எதைப் பகிர்வது எனத் தேர்ந்தெடுக்கவும். கணினி ஒலியும் வேண்டுமெனில் அங்குள்ள ஒலி விருப்பத்தையும் இயக்கவும்.
+The recording stays on this computer. It is not sent anywhere.|La registrazione resta su questo computer. Non viene inviata da nessuna parte.|La grabación se queda en este equipo. No se envía a ningún sitio.|Die Aufzeichnung bleibt auf diesem Computer. Sie wird nirgendwohin gesendet.|रिकॉर्डिंग इसी कंप्यूटर पर रहती है। इसे कहीं नहीं भेजा जाता।|பதிவு இந்தக் கணினியிலேயே இருக்கும். எங்கும் அனுப்பப்படாது.
+Choose what to record|Scegli che cosa registrare|Elegir qué grabar|Aufnahmebereich wählen|क्या रिकॉर्ड करना है चुनें|எதைப் பதிவு செய்வது எனத் தேர்ந்தெடு
+Pause|Pausa|Pausar|Pause|रोकें|இடைநிறுத்து
+Continue|Continua|Continuar|Fortsetzen|जारी रखें|தொடர்
+Stop and save|Interrompi e salva|Detener y guardar|Beenden und speichern|बंद करें और सहेजें|நிறுத்திச் சேமி
+Throw away the recording|Elimina la registrazione|Descartar la grabación|Aufzeichnung verwerfen|रिकॉर्डिंग हटाएँ|பதிவை நீக்கு
+What you have recorded so far will be lost.|Ciò che hai registrato finora andrà perso.|Se perderá lo que has grabado hasta ahora.|Das bisher Aufgezeichnete geht verloren.|अब तक की रिकॉर्डिंग खो जाएगी।|இதுவரை பதிவு செய்தது இழக்கப்படும்.
+Throw away|Elimina|Descartar|Verwerfen|हटाएँ|நீக்கு
+Get ready. Switch to what you want to show.|Preparati. Passa a ciò che vuoi mostrare.|Prepárate. Cambia a lo que quieres mostrar.|Machen Sie sich bereit. Wechseln Sie zu dem, was Sie zeigen möchten.|तैयार हो जाइए। जो दिखाना है उस पर जाएँ।|தயாராகுங்கள். காட்ட விரும்புவதற்கு மாறவும்.
+Recording. Come back here to stop, or press “Stop sharing” in the browser’s bar.|Registrazione in corso. Torna qui per interrompere o premi “Interrompi condivisione” nella barra del browser.|Grabando. Vuelve aquí para detener o pulsa “Dejar de compartir” en la barra del navegador.|Aufzeichnung läuft. Kommen Sie zum Beenden hierher zurück oder drücken Sie „Freigabe beenden“ in der Browserleiste.|रिकॉर्डिंग चल रही है। रोकने के लिए यहाँ वापस आएँ या ब्राउज़र की पट्टी में “साझा करना बंद करें” दबाएँ।|பதிவாகிறது. நிறுத்த இங்கே திரும்பவும் அல்லது உலாவிப் பட்டியில் “பகிர்வதை நிறுத்து” அழுத்தவும்.
+Picture in {}… Switch to what you want to show.|Immagine tra {}… Passa a ciò che vuoi mostrare.|Imagen en {}… Cambia a lo que quieres mostrar.|Bild in {}… Wechseln Sie zu dem, was Sie zeigen möchten.|{} में चित्र… जो दिखाना है उस पर जाएँ।|{} இல் படம்… காட்ட விரும்புவதற்கு மாறவும்.
+Copied. Press Ctrl+V in a document, a slide or another program.|Copiato. Premi Ctrl+V in un documento, una diapositiva o un altro programma.|Copiado. Pulsa Ctrl+V en un documento, una diapositiva u otro programa.|Kopiert. Drücken Sie Strg+V in einem Dokument, einer Folie oder einem anderen Programm.|कॉपी हो गया। दस्तावेज़, स्लाइड या किसी अन्य प्रोग्राम में Ctrl+V दबाएँ।|நகலெடுக்கப்பட்டது. ஆவணம், ஸ்லைடு அல்லது வேறு நிரலில் Ctrl+V அழுத்தவும்.
+The picture could not be copied: {t}|Impossibile copiare l'immagine: {t}|No se pudo copiar la imagen: {t}|Das Bild konnte nicht kopiert werden: {t}|चित्र कॉपी नहीं हो सका: {t}|படத்தை நகலெடுக்க முடியவில்லை: {t}
+The picture could not be taken: {t}|Impossibile scattare l'immagine: {t}|No se pudo hacer la captura: {t}|Das Bild konnte nicht aufgenommen werden: {t}|चित्र नहीं लिया जा सका: {t}|படம் எடுக்க முடியவில்லை: {t}
+The recording did not work: {t}|La registrazione non è riuscita: {t}|La grabación no funcionó: {t}|Die Aufzeichnung hat nicht funktioniert: {t}|रिकॉर्डिंग नहीं हो सकी: {t}|பதிவு செய்ய முடியவில்லை: {t}
+The screen could not be shared: {t}|Impossibile condividere lo schermo: {t}|No se pudo compartir la pantalla: {t}|Der Bildschirm konnte nicht geteilt werden: {t}|स्क्रीन साझा नहीं हो सकी: {t}|திரையைப் பகிர முடியவில்லை: {t}
+nothing was received from the screen.|non è arrivato nulla dallo schermo.|no se recibió nada de la pantalla.|vom Bildschirm kam nichts an.|स्क्रीन से कुछ नहीं मिला।|திரையிலிருந்து எதுவும் வரவில்லை.
+nothing was recorded.|non è stato registrato nulla.|no se grabó nada.|es wurde nichts aufgezeichnet.|कुछ भी रिकॉर्ड नहीं हुआ।|எதுவும் பதிவாகவில்லை.
+there is no picture yet.|non c'è ancora un'immagine.|todavía no hay ninguna imagen.|es gibt noch kein Bild.|अभी कोई चित्र नहीं है।|இன்னும் படம் இல்லை.
+the recording is missing.|la registrazione manca.|falta la grabación.|die Aufzeichnung fehlt.|रिकॉर्डिंग मौजूद नहीं है।|பதிவு இல்லை.
+Take a snapshot or open a picture first.|Prima scatta un'istantanea o apri un'immagine.|Primero haz una captura o abre una imagen.|Nehmen Sie zuerst einen Schnappschuss auf oder öffnen Sie ein Bild.|पहले स्नैपशॉट लें या चित्र खोलें।|முதலில் திரைப்பிடிப்பு எடுக்கவும் அல்லது படத்தைத் திறக்கவும்.
+Taking pictures of the screen needs Microsoft Edge or Google Chrome on a computer.|Per catturare lo schermo serve Microsoft Edge o Google Chrome su un computer.|Para capturar la pantalla se necesita Microsoft Edge o Google Chrome en un ordenador.|Für Bildschirmaufnahmen brauchen Sie Microsoft Edge oder Google Chrome auf einem Computer.|स्क्रीन की तस्वीर लेने के लिए कंप्यूटर पर Microsoft Edge या Google Chrome चाहिए।|திரையைப் படம் எடுக்க கணினியில் Microsoft Edge அல்லது Google Chrome தேவை.
+The microphone is not available, so your voice will not be recorded.|Il microfono non è disponibile, quindi la tua voce non verrà registrata.|El micrófono no está disponible, así que tu voz no se grabará.|Das Mikrofon ist nicht verfügbar, daher wird Ihre Stimme nicht aufgenommen.|माइक्रोफ़ोन उपलब्ध नहीं है, इसलिए आपकी आवाज़ रिकॉर्ड नहीं होगी।|மைக்ரோஃபோன் கிடைக்கவில்லை, எனவே உங்கள் குரல் பதிவாகாது.
+The recording stopped early, but everything until then was kept.|La registrazione si è interrotta prima, ma tutto fino a quel momento è stato conservato.|La grabación se detuvo antes de tiempo, pero se conservó todo hasta ese momento.|Die Aufzeichnung endete vorzeitig, aber alles bis dahin wurde behalten.|रिकॉर्डिंग पहले ही रुक गई, लेकिन तब तक का सब कुछ रखा गया है।|பதிவு முன்னதாகவே நின்றது, ஆனால் அதுவரை உள்ள அனைத்தும் வைக்கப்பட்டன.
+There was no room to keep the recording here, so it was saved to your Downloads folder.|Qui non c'era spazio per la registrazione, quindi è stata salvata nella cartella Download.|No había espacio para guardar aquí la grabación, así que se guardó en la carpeta Descargas.|Hier war kein Platz für die Aufzeichnung, daher wurde sie im Ordner Downloads gespeichert.|यहाँ रिकॉर्डिंग रखने की जगह नहीं थी, इसलिए उसे डाउनलोड फ़ोल्डर में सहेजा गया।|பதிவை இங்கே வைக்க இடமில்லை, எனவே அது பதிவிறக்கங்கள் கோப்புறையில் சேமிக்கப்பட்டது.
+This video cannot be played here.|Questo video non può essere riprodotto qui.|Este vídeo no se puede reproducir aquí.|Dieses Video kann hier nicht abgespielt werden.|यह वीडियो यहाँ नहीं चल सकता।|இந்த வீடியோவை இங்கே இயக்க முடியாது.
+A recording cannot be printed. Take a picture of a moment in it first.|Una registrazione non si può stampare. Prima ricava un'immagine da un suo momento.|Una grabación no se puede imprimir. Primero saca una imagen de un momento.|Eine Aufzeichnung kann nicht gedruckt werden. Machen Sie zuerst ein Bild von einem Moment daraus.|रिकॉर्डिंग प्रिंट नहीं हो सकती। पहले उसके किसी पल का चित्र लें।|பதிவை அச்சிட முடியாது. முதலில் அதில் ஒரு தருணத்தைப் படம் எடுக்கவும்.
+Recordings are not in the backup|Le registrazioni non sono nel backup|Las grabaciones no están en la copia|Aufzeichnungen sind nicht in der Sicherung|रिकॉर्डिंग बैकअप में नहीं हैं|பதிவுகள் காப்புப்பிரதியில் இல்லை
+Videos are too large for the backup file. Open each recording and choose Save the video.|I video sono troppo grandi per il file di backup. Apri ogni registrazione e scegli Salva il video.|Los vídeos son demasiado grandes para el archivo de copia. Abre cada grabación y elige Guardar el vídeo.|Videos sind zu groß für die Sicherungsdatei. Öffnen Sie jede Aufzeichnung und wählen Sie Video speichern.|वीडियो बैकअप फ़ाइल के लिए बहुत बड़े हैं। हर रिकॉर्डिंग खोलें और वीडियो सहेजें चुनें।|வீடியோக்கள் காப்புப்பிரதி கோப்புக்கு மிகப் பெரியவை. ஒவ்வொரு பதிவையும் திறந்து வீடியோவைச் சேமி என்பதைத் தேர்ந்தெடுக்கவும்.
+Getting ready…|Preparazione…|Preparando…|Wird vorbereitet…|तैयारी हो रही है…|தயாராகிறது…
+this computer could not make a video just now. Close other programs and try again.|questo computer non è riuscito a creare un video. Chiudi altri programmi e riprova.|este equipo no pudo crear un vídeo ahora. Cierra otros programas e inténtalo de nuevo.|dieser Computer konnte gerade kein Video erstellen. Schließen Sie andere Programme und versuchen Sie es erneut.|यह कंप्यूटर अभी वीडियो नहीं बना सका। दूसरे प्रोग्राम बंद करके फिर कोशिश करें।|இந்தக் கணினியால் இப்போது வீடியோ உருவாக்க முடியவில்லை. மற்ற நிரல்களை மூடி மீண்டும் முயலவும்.
+Scrolling snapshot|Istantanea a scorrimento|Captura con desplazamiento|Schnappschuss mit Scrollen|स्क्रॉल वाला स्नैपशॉट|உருட்டும் திரைப்பிடிப்பு
+1. Scroll the page to its beginning.|1. Scorri la pagina fino all'inizio.|1. Desplázate hasta el principio de la página.|1. Scrollen Sie zum Anfang der Seite.|1. पेज को स्क्रॉल करके शुरुआत पर ले जाएँ।|1. பக்கத்தின் தொடக்கத்துக்கு உருட்டவும்.
+2. Choose the tab or window to share.|2. Scegli la scheda o la finestra da condividere.|2. Elige la pestaña o ventana que quieres compartir.|2. Wählen Sie den Tab oder das Fenster zum Teilen.|2. साझा करने के लिए टैब या विंडो चुनें।|2. பகிர வேண்டிய தாவல் அல்லது சாளரத்தைத் தேர்ந்தெடுக்கவும்.
+3. Scroll down slowly to the end of the page.|3. Scorri lentamente fino alla fine della pagina.|3. Desplázate despacio hasta el final de la página.|3. Scrollen Sie langsam bis zum Ende der Seite.|3. धीरे-धीरे पेज के अंत तक स्क्रॉल करें।|3. பக்கத்தின் முடிவு வரை மெதுவாக உருட்டவும்.
+4. Come back here and press Finish.|4. Torna qui e premi Fine.|4. Vuelve aquí y pulsa Terminar.|4. Kommen Sie hierher zurück und drücken Sie Fertig.|4. यहाँ वापस आएँ और समाप्त दबाएँ।|4. இங்கே திரும்பி வந்து முடி என்பதை அழுத்தவும்.
+Choose the page|Scegli la pagina|Elegir la página|Seite auswählen|पेज चुनें|பக்கத்தைத் தேர்ந்தெடு
+Finish|Fine|Terminar|Fertig|समाप्त|முடி
+Scroll down slowly to the end of the page. Then come back here and press Finish.|Scorri lentamente fino alla fine della pagina. Poi torna qui e premi Fine.|Desplázate despacio hasta el final de la página. Después vuelve aquí y pulsa Terminar.|Scrollen Sie langsam bis zum Ende der Seite. Kommen Sie dann hierher zurück und drücken Sie Fertig.|धीरे-धीरे पेज के अंत तक स्क्रॉल करें। फिर यहाँ वापस आकर समाप्त दबाएँ।|பக்கத்தின் முடிவு வரை மெதுவாக உருட்டவும். பிறகு இங்கே திரும்பி வந்து முடி என்பதை அழுத்தவும்.
+That was too fast. Scroll back up a little until this message goes away, then continue slowly.|Troppo veloce. Torna un po' più su finché questo messaggio scompare, poi continua lentamente.|Demasiado rápido. Vuelve a subir un poco hasta que desaparezca este mensaje y sigue despacio.|Das war zu schnell. Scrollen Sie etwas zurück nach oben, bis diese Meldung verschwindet, und dann langsam weiter.|यह बहुत तेज़ था। थोड़ा ऊपर स्क्रॉल करें जब तक यह संदेश न हटे, फिर धीरे-धीरे आगे बढ़ें।|இது மிக வேகமாக இருந்தது. இந்தச் செய்தி மறையும் வரை சிறிது மேலே உருட்டி, பிறகு மெதுவாகத் தொடரவும்.
+The picture has reached its greatest length, so it ends there.|L'immagine ha raggiunto la lunghezza massima, quindi finisce lì.|La imagen ha alcanzado su longitud máxima, así que termina ahí.|Das Bild hat seine größte Länge erreicht und endet deshalb dort.|चित्र अपनी अधिकतम लंबाई तक पहुँच गया है, इसलिए वहीं समाप्त होता है।|படம் அதன் அதிகபட்ச நீளத்தை எட்டிவிட்டதால் அங்கேயே முடிகிறது.
+The page did not move, so the picture shows only what was visible.|La pagina non si è mossa, quindi l'immagine mostra solo ciò che era visibile.|La página no se movió, así que la imagen muestra solo lo que estaba visible.|Die Seite hat sich nicht bewegt, deshalb zeigt das Bild nur, was sichtbar war.|पेज नहीं हिला, इसलिए चित्र में केवल वही है जो दिख रहा था।|பக்கம் நகரவில்லை, எனவே படத்தில் தெரிந்த பகுதி மட்டுமே உள்ளது.
+Scrolling snapshots need a newer version of Microsoft Edge or Google Chrome.|Le istantanee a scorrimento richiedono una versione più recente di Microsoft Edge o Google Chrome.|Las capturas con desplazamiento necesitan una versión más reciente de Microsoft Edge o Google Chrome.|Schnappschüsse mit Scrollen brauchen eine neuere Version von Microsoft Edge oder Google Chrome.|स्क्रॉल वाले स्नैपशॉट के लिए Microsoft Edge या Google Chrome का नया संस्करण चाहिए।|உருட்டும் திரைப்பிடிப்புக்கு Microsoft Edge அல்லது Google Chrome-இன் புதிய பதிப்பு தேவை.
+the picture is too large.|l'immagine è troppo grande.|la imagen es demasiado grande.|das Bild ist zu groß.|चित्र बहुत बड़ा है।|படம் மிகப் பெரியது.

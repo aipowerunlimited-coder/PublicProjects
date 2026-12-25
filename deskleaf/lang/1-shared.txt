@@ -1,0 +1,202 @@
+# English|Italiano|Español|Deutsch|हिन्दी|தமிழ்
+# {} is text that is filled in, {t} is filled in and also translated. {1} and {2} change the order.
+File|File|Archivo|Datei|फ़ाइल|கோப்பு
+Home|Home|Inicio|Start|होम|முகப்பு
+Insert|Inserisci|Insertar|Einfügen|सम्मिलित करें|செருகு
+View|Visualizza|Vista|Ansicht|दृश्य|காட்சி
+OK|OK|Aceptar|OK|ठीक है|சரி
+Cancel|Annulla|Cancelar|Abbrechen|रद्द करें|ரத்து செய்
+Close|Chiudi|Cerrar|Schließen|बंद करें|மூடு
+Name|Nome|Nombre|Name|नाम|பெயர்
+Delete|Elimina|Eliminar|Löschen|हटाएँ|நீக்கு
+Theme colours|Colori del tema|Colores del tema|Designfarben|थीम के रंग|தீம் நிறங்கள்
+Standard colours|Colori standard|Colores estándar|Standardfarben|मानक रंग|நிலையான நிறங்கள்
+More colours…|Altri colori…|Más colores…|Weitere Farben…|और रंग…|மேலும் நிறங்கள்…
+{t} options|Opzioni: {t}|Opciones: {t}|Optionen: {t}|{t} के विकल्प|{t} விருப்பங்கள்
+Language|Lingua|Idioma|Sprache|भाषा|மொழி
+This file unpacks to far more data than a normal document, so it was not opened.|Questo file contiene molti più dati di un normale documento, quindi non è stato aperto.|Este archivo contiene muchos más datos que un documento normal, así que no se abrió.|Diese Datei enthält viel mehr Daten als ein normales Dokument und wurde deshalb nicht geöffnet.|इस फ़ाइल में सामान्य दस्तावेज़ से बहुत ज़्यादा डेटा है, इसलिए इसे नहीं खोला गया।|இந்தக் கோப்பில் வழக்கமான ஆவணத்தை விட மிக அதிகமான தரவு உள்ளதால் அது திறக்கப்படவில்லை.
+This is not a valid Office file. Older .doc, .xls and .ppt files, and password-protected files, are not supported.|Non è un file Office valido. I vecchi file .doc, .xls e .ppt e i file protetti da password non sono supportati.|No es un archivo de Office válido. No se admiten archivos antiguos .doc, .xls y .ppt ni archivos protegidos con contraseña.|Dies ist keine gültige Office-Datei. Ältere .doc-, .xls- und .ppt-Dateien sowie kennwortgeschützte Dateien werden nicht unterstützt.|यह मान्य Office फ़ाइल नहीं है। पुरानी .doc, .xls और .ppt फ़ाइलें और पासवर्ड वाली फ़ाइलें समर्थित नहीं हैं।|இது சரியான Office கோப்பு அல்ல. பழைய .doc, .xls, .ppt கோப்புகளும் கடவுச்சொல் உள்ள கோப்புகளும் ஆதரிக்கப்படாது.
+That image could not be read.|Impossibile leggere l'immagine.|No se pudo leer la imagen.|Das Bild konnte nicht gelesen werden.|वह चित्र पढ़ा नहीं जा सका।|அந்தப் படத்தைப் படிக்க முடியவில்லை.
+no document was found inside the file.|il file non contiene alcun documento.|el archivo no contiene ningún documento.|in der Datei wurde kein Dokument gefunden.|फ़ाइल में कोई दस्तावेज़ नहीं मिला।|கோப்பில் ஆவணம் எதுவும் இல்லை.
+no workbook was found inside the file.|il file non contiene alcun foglio di calcolo.|el archivo no contiene ninguna hoja de cálculo.|in der Datei wurde keine Tabelle gefunden.|फ़ाइल में कोई स्प्रेडशीट नहीं मिली।|கோப்பில் விரிதாள் எதுவும் இல்லை.
+the workbook has no sheets that can be shown.|non ci sono fogli da mostrare.|no hay hojas que se puedan mostrar.|es gibt keine Blätter, die angezeigt werden können.|दिखाने लायक कोई शीट नहीं है।|காட்டக்கூடிய தாள்கள் எதுவும் இல்லை.
+no presentation was found inside the file.|il file non contiene alcuna presentazione.|el archivo no contiene ninguna presentación.|in der Datei wurde keine Präsentation gefunden.|फ़ाइल में कोई प्रस्तुति नहीं मिली।|கோப்பில் விளக்கக்காட்சி எதுவும் இல்லை.
+the presentation has no slides.|la presentazione non ha diapositive.|la presentación no tiene diapositivas.|die Präsentation hat keine Folien.|प्रस्तुति में कोई स्लाइड नहीं है।|விளக்கக்காட்சியில் ஸ்லைடுகள் இல்லை.
+finish the cell you are editing first.|termina prima la cella che stai modificando.|termina antes la celda que estás editando.|schließen Sie zuerst die Zelle ab, die Sie bearbeiten.|पहले वह सेल पूरा करें जिसे आप बदल रहे हैं।|முதலில் நீங்கள் திருத்தும் கலத்தை முடிக்கவும்.
+Something went wrong: {t}|Si è verificato un errore: {t}|Algo salió mal: {t}|Etwas ist schiefgelaufen: {t}|कुछ गड़बड़ हुई: {t}|ஏதோ தவறு நடந்தது: {t}
+This browser is blocking local storage, so automatic saving is off. Use File > Save to keep your work.|Questo browser blocca l'archiviazione locale, quindi il salvataggio automatico è disattivato. Usa File > Salva per conservare il tuo lavoro.|Este navegador bloquea el almacenamiento local, así que el guardado automático está desactivado. Usa Archivo > Guardar para conservar tu trabajo.|Dieser Browser blockiert den lokalen Speicher, daher ist das automatische Speichern aus. Sichern Sie Ihre Arbeit mit Datei > Speichern.|यह ब्राउज़र स्थानीय स्टोरेज रोक रहा है, इसलिए अपने-आप सहेजना बंद है। अपना काम रखने के लिए फ़ाइल > सहेजें का उपयोग करें।|இந்த உலாவி உள்ளூர் சேமிப்பகத்தைத் தடுப்பதால் தானியங்கி சேமிப்பு முடக்கப்பட்டுள்ளது. உங்கள் வேலையைச் சேமிக்க கோப்பு > சேமி என்பதைப் பயன்படுத்தவும்.
+That document is no longer on this computer.|Quel documento non è più su questo computer.|Ese documento ya no está en este equipo.|Dieses Dokument ist nicht mehr auf diesem Computer.|वह दस्तावेज़ अब इस कंप्यूटर पर नहीं है।|அந்த ஆவணம் இப்போது இந்தக் கணினியில் இல்லை.
+Untitled document|Documento senza titolo|Documento sin título|Unbenanntes Dokument|बिना शीर्षक दस्तावेज़|தலைப்பிடாத ஆவணம்
+Untitled spreadsheet|Foglio di calcolo senza titolo|Hoja de cálculo sin título|Unbenannte Tabelle|बिना शीर्षक स्प्रेडशीट|தலைப்பிடாத விரிதாள்
+Untitled presentation|Presentazione senza titolo|Presentación sin título|Unbenannte Präsentation|बिना शीर्षक प्रस्तुति|தலைப்பிடாத விளக்கக்காட்சி
+New blank document|Nuovo documento vuoto|Nuevo documento en blanco|Neues leeres Dokument|नया खाली दस्तावेज़|புதிய வெற்று ஆவணம்
+New blank spreadsheet|Nuovo foglio di calcolo vuoto|Nueva hoja de cálculo en blanco|Neue leere Tabelle|नई खाली स्प्रेडशीट|புதிய வெற்று விரிதாள்
+New blank presentation|Nuova presentazione vuota|Nueva presentación en blanco|Neue leere Präsentation|नई खाली प्रस्तुति|புதிய வெற்று விளக்கக்காட்சி
+(copy)|(copia)|(copia)|(Kopie)|(प्रति)|(நகல்)
+Today {}|Oggi {}|Hoy {}|Heute {}|आज {}|இன்று {}
+Open in new window|Apri in una nuova finestra|Abrir en una ventana nueva|In neuem Fenster öffnen|नई विंडो में खोलें|புதிய சாளரத்தில் திற
+Rename…|Rinomina…|Cambiar nombre…|Umbenennen…|नाम बदलें…|மறுபெயரிடு…
+Rename document|Rinomina documento|Cambiar nombre del documento|Dokument umbenennen|दस्तावेज़ का नाम बदलें|ஆவணத்தை மறுபெயரிடு
+Make a copy|Crea una copia|Hacer una copia|Kopie erstellen|प्रति बनाएँ|நகல் எடு
+Delete document|Elimina documento|Eliminar documento|Dokument löschen|दस्तावेज़ हटाएँ|ஆவணத்தை நீக்கு
+“{}” will be permanently deleted from this app. Files you saved to disk are not affected.|“{}” verrà eliminato definitivamente da questa app. I file salvati su disco non cambiano.|“{}” se eliminará definitivamente de esta aplicación. Los archivos que guardaste en el disco no se ven afectados.|„{}“ wird endgültig aus dieser App gelöscht. Auf der Festplatte gespeicherte Dateien bleiben erhalten.|“{}” इस ऐप से हमेशा के लिए हटा दिया जाएगा। डिस्क पर सहेजी गई फ़ाइलों पर कोई असर नहीं होगा।|“{}” இந்தச் செயலியிலிருந்து நிரந்தரமாக நீக்கப்படும். வட்டில் சேமித்த கோப்புகள் பாதிக்கப்படாது.
+Remove from favourites|Rimuovi dai preferiti|Quitar de favoritos|Aus Favoriten entfernen|पसंदीदा से हटाएँ|பிடித்தவற்றிலிருந்து நீக்கு
+Add to favourites|Aggiungi ai preferiti|Añadir a favoritos|Zu Favoriten hinzufügen|पसंदीदा में जोड़ें|பிடித்தவற்றில் சேர்
+Favourite|Preferito|Favorito|Favorit|पसंदीदा|பிடித்தது
+More actions|Altre azioni|Más acciones|Weitere Aktionen|और कार्रवाइयाँ|மேலும் செயல்கள்
+No documents match.|Nessun documento corrispondente.|Ningún documento coincide.|Keine passenden Dokumente.|कोई मेल खाता दस्तावेज़ नहीं।|பொருந்தும் ஆவணங்கள் இல்லை.
+Nothing here yet. Start something new above, or open a file from your computer.|Ancora niente qui. Crea qualcosa di nuovo sopra oppure apri un file dal computer.|Aún no hay nada. Crea algo nuevo arriba o abre un archivo de tu equipo.|Hier ist noch nichts. Beginnen Sie oben etwas Neues oder öffnen Sie eine Datei von Ihrem Computer.|यहाँ अभी कुछ नहीं है। ऊपर कुछ नया शुरू करें या अपने कंप्यूटर से फ़ाइल खोलें।|இங்கு இன்னும் எதுவும் இல்லை. மேலே புதிதாகத் தொடங்கவும் அல்லது உங்கள் கணினியிலிருந்து ஒரு கோப்பைத் திறக்கவும்.
+All|Tutti|Todos|Alle|सभी|அனைத்தும்
+Documents|Documenti|Documentos|Dokumente|दस्तावेज़|ஆவணங்கள்
+Spreadsheets|Fogli di calcolo|Hojas de cálculo|Tabellen|स्प्रेडशीट|விரிதாள்கள்
+Presentations|Presentazioni|Presentaciones|Präsentationen|प्रस्तुतियाँ|விளக்கக்காட்சிகள்
+Favourites|Preferiti|Favoritos|Favoriten|पसंदीदा|பிடித்தவை
+Search your documents|Cerca nei tuoi documenti|Buscar en tus documentos|Ihre Dokumente durchsuchen|अपने दस्तावेज़ खोजें|உங்கள் ஆவணங்களில் தேடு
+Open a file…|Apri un file…|Abrir un archivo…|Datei öffnen…|फ़ाइल खोलें…|கோப்பைத் திற…
+Backup and appearance|Backup e aspetto|Copia de seguridad y apariencia|Sicherung und Darstellung|बैकअप और रूप|காப்புப்பிரதி மற்றும் தோற்றம்
+Back up everything…|Backup di tutto…|Hacer copia de todo…|Alles sichern…|सब कुछ बैकअप करें…|அனைத்தையும் காப்புப் பிரதி எடு…
+Restore a backup…|Ripristina un backup…|Restaurar una copia…|Sicherung wiederherstellen…|बैकअप वापस लाएँ…|காப்புப்பிரதியை மீட்டெடு…
+Light / dark|Chiaro / scuro|Claro / oscuro|Hell / dunkel|हल्का / गहरा|வெளிர் / இருள்
+Check for updates (version {})|Cerca aggiornamenti (versione {})|Buscar actualizaciones (versión {})|Nach Updates suchen (Version {})|अपडेट देखें (संस्करण {})|புதுப்பிப்புகளைச் சரிபார் (பதிப்பு {})
+Your documents|I tuoi documenti|Tus documentos|Ihre Dokumente|आपके दस्तावेज़|உங்கள் ஆவணங்கள்
+Document name|Nome del documento|Nombre del documento|Dokumentname|दस्तावेज़ का नाम|ஆவணத்தின் பெயர்
+Saved on this computer|Salvato su questo computer|Guardado en este equipo|Auf diesem Computer gespeichert|इस कंप्यूटर पर सहेजा गया|இந்தக் கணினியில் சேமிக்கப்பட்டது
+Save to a file|Salva in un file|Guardar en un archivo|In Datei speichern|फ़ाइल में सहेजें|கோப்பில் சேமி
+Undo|Annulla azione|Deshacer|Rückgängig|पूर्ववत करें|செயல்தவிர்
+Redo|Ripeti|Rehacer|Wiederholen|फिर से करें|மீண்டும் செய்
+This document could not be opened: {t}|Impossibile aprire il documento: {t}|No se pudo abrir el documento: {t}|Das Dokument konnte nicht geöffnet werden: {t}|यह दस्तावेज़ नहीं खुल सका: {t}|இந்த ஆவணத்தைத் திறக்க முடியவில்லை: {t}
+Save as|Salva come|Guardar como|Speichern als|इस रूप में सहेजें|இவ்வாறு சேமி
+Print or save as PDF|Stampa o salva come PDF|Imprimir o guardar como PDF|Drucken oder als PDF speichern|प्रिंट करें या PDF में सहेजें|அச்சிடு அல்லது PDF ஆகச் சேமி
+Saving…|Salvataggio…|Guardando…|Wird gespeichert…|सहेजा जा रहा है…|சேமிக்கிறது…
+Not saved|Non salvato|Sin guardar|Nicht gespeichert|सहेजा नहीं गया|சேமிக்கப்படவில்லை
+Automatic saving failed. Use Ctrl+S to save to a file.|Salvataggio automatico non riuscito. Premi Ctrl+S per salvare in un file.|Falló el guardado automático. Pulsa Ctrl+S para guardar en un archivo.|Automatisches Speichern fehlgeschlagen. Speichern Sie mit Ctrl+S in eine Datei.|अपने-आप सहेजना विफल रहा। फ़ाइल में सहेजने के लिए Ctrl+S दबाएँ।|தானியங்கி சேமிப்பு தோல்வியடைந்தது. கோப்பில் சேமிக்க Ctrl+S அழுத்தவும்.
+Writing file…|Scrittura del file…|Escribiendo archivo…|Datei wird geschrieben…|फ़ाइल लिखी जा रही है…|கோப்பு எழுதப்படுகிறது…
+Saved {}|Salvato: {}|Guardado: {}|Gespeichert: {}|सहेजा गया: {}|சேமிக்கப்பட்டது: {}
+File not saved|File non salvato|Archivo no guardado|Datei nicht gespeichert|फ़ाइल सहेजी नहीं गई|கோப்பு சேமிக்கப்படவில்லை
+The file could not be saved: {t}|Impossibile salvare il file: {t}|No se pudo guardar el archivo: {t}|Die Datei konnte nicht gespeichert werden: {t}|फ़ाइल सहेजी नहीं जा सकी: {t}|கோப்பைச் சேமிக்க முடியவில்லை: {t}
+Opening {}…|Apertura di {}…|Abriendo {}…|{} wird geöffnet…|{} खोली जा रही है…|{} திறக்கப்படுகிறது…
+this is an older Office format. Save it as {} first.|è un vecchio formato di Office. Salvalo prima come {}.|es un formato antiguo de Office. Guárdalo antes como {}.|dies ist ein älteres Office-Format. Speichern Sie es zuerst als {}.|यह पुराना Office फ़ॉर्मेट है। पहले इसे {} के रूप में सहेजें।|இது பழைய Office வடிவம். முதலில் அதை {} ஆகச் சேமிக்கவும்.
+files of type {} are not supported.|i file di tipo {} non sono supportati.|los archivos de tipo {} no se admiten.|Dateien vom Typ {} werden nicht unterstützt.|{} प्रकार की फ़ाइलें समर्थित नहीं हैं।|{} வகைக் கோப்புகள் ஆதரிக்கப்படாது.
+Could not open {}: {t}|Impossibile aprire {}: {t}|No se pudo abrir {}: {t}|{} konnte nicht geöffnet werden: {t}|{} नहीं खुल सकी: {t}|{} திறக்க முடியவில்லை: {t}
+Backed up {} documents|Backup di {} documenti completato|Copia de {} documentos hecha|{} Dokumente gesichert|{} दस्तावेज़ों का बैकअप हो गया|{} ஆவணங்கள் காப்புப் பிரதி எடுக்கப்பட்டன
+That file is not a Deskleaf backup.|Quel file non è un backup di Deskleaf.|Ese archivo no es una copia de Deskleaf.|Diese Datei ist keine Deskleaf-Sicherung.|वह फ़ाइल Deskleaf का बैकअप नहीं है।|அந்தக் கோப்பு Deskleaf காப்புப்பிரதி அல்ல.
+Restored {} documents|{} documenti ripristinati|{} documentos restaurados|{} Dokumente wiederhergestellt|{} दस्तावेज़ वापस लाए गए|{} ஆவணங்கள் மீட்டெடுக்கப்பட்டன
+Updates work in the installed app and on the website.|Gli aggiornamenti funzionano nell'app installata e sul sito web.|Las actualizaciones funcionan en la aplicación instalada y en el sitio web.|Updates funktionieren in der installierten App und auf der Website.|अपडेट इंस्टॉल किए गए ऐप और वेबसाइट पर काम करते हैं।|நிறுவப்பட்ட செயலியிலும் இணையதளத்திலும் புதுப்பிப்புகள் செயல்படும்.
+Installing the new version…|Installazione della nuova versione…|Instalando la nueva versión…|Neue Version wird installiert…|नया संस्करण इंस्टॉल हो रहा है…|புதிய பதிப்பு நிறுவப்படுகிறது…
+You have the latest version.|Hai la versione più recente.|Tienes la versión más reciente.|Sie haben die neueste Version.|आपके पास नवीनतम संस्करण है।|உங்களிடம் சமீபத்திய பதிப்பு உள்ளது.
+Could not check for updates. Are you online?|Impossibile cercare aggiornamenti. Sei online?|No se pudieron buscar actualizaciones. ¿Tienes conexión?|Suche nach Updates fehlgeschlagen. Sind Sie online?|अपडेट नहीं देखे जा सके। क्या आप ऑनलाइन हैं?|புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை. இணைய இணைப்பு உள்ளதா?
+Blank|Vuoto|En blanco|Leer|खाली|வெற்று
+Letter|Lettera|Carta|Brief|पत्र|கடிதம்
+Résumé|Curriculum|Currículum|Lebenslauf|बायोडाटा|தன்விவரம்
+Report|Relazione|Informe|Bericht|रिपोर्ट|அறிக்கை
+Meeting notes|Verbale di riunione|Notas de reunión|Besprechungsnotizen|बैठक के नोट्स|கூட்டக் குறிப்புகள்
+Monthly budget|Budget mensile|Presupuesto mensual|Monatsbudget|मासिक बजट|மாதாந்திர பட்ஜெட்
+Invoice|Fattura|Factura|Rechnung|चालान|விலைப்பட்டியல்
+Loan calculator|Calcolo prestito|Calculadora de préstamos|Kreditrechner|ऋण कैलकुलेटर|கடன் கணிப்பான்
+Task list|Elenco attività|Lista de tareas|Aufgabenliste|कार्य सूची|பணிப் பட்டியல்
+Pitch|Proposta|Propuesta|Pitch|पिच|திட்ட முன்வைப்பு
+Project update|Stato del progetto|Estado del proyecto|Projektstand|प्रोजेक्ट अपडेट|திட்டப் புதுப்பிப்பு
+Lesson|Lezione|Lección|Unterricht|पाठ|பாடம்
+Column|Colonne|Columnas|Säulen|स्तंभ|நெடுவரிசை
+Stacked column|Colonne in pila|Columnas apiladas|Gestapelte Säulen|स्टैक्ड स्तंभ|அடுக்கு நெடுவரிசை
+Bar|Barre|Barras|Balken|पट्टी|பட்டை
+Line|Linea|Línea|Linie|रेखा|கோடு
+Area|Area|Área|Fläche|क्षेत्र|பரப்பு
+Pie|Torta|Circular|Kreis|पाई|வட்டம்
+Doughnut|Anello|Anillo|Ring|डोनट|வளையம்
+Scatter|Dispersione|Dispersión|Punkte|स्कैटर|சிதறல்
+Chart|Grafico|Gráfico|Diagramm|चार्ट|விளக்கப்படம்
+Use chart|Usa grafico|Usar gráfico|Diagramm verwenden|चार्ट का उपयोग करें|விளக்கப்படத்தைப் பயன்படுத்து
+Type|Tipo|Tipo|Typ|प्रकार|வகை
+Data. First row: series names. First column: labels. You can paste cells from a spreadsheet, or use commas.|Dati. Prima riga: nomi delle serie. Prima colonna: etichette. Puoi incollare celle da un foglio di calcolo o usare le virgole.|Datos. Primera fila: nombres de las series. Primera columna: etiquetas. Puedes pegar celdas de una hoja de cálculo o usar comas.|Daten. Erste Zeile: Namen der Reihen. Erste Spalte: Beschriftungen. Sie können Zellen aus einer Tabelle einfügen oder Kommas verwenden.|डेटा। पहली पंक्ति: शृंखलाओं के नाम। पहला स्तंभ: लेबल। आप स्प्रेडशीट से सेल पेस्ट कर सकते हैं या अल्पविराम का उपयोग कर सकते हैं।|தரவு. முதல் வரிசை: தொடர்களின் பெயர்கள். முதல் நெடுவரிசை: லேபிள்கள். விரிதாளிலிருந்து கலங்களை ஒட்டலாம் அல்லது காற்புள்ளிகளைப் பயன்படுத்தலாம்.
+Show legend|Mostra legenda|Mostrar leyenda|Legende anzeigen|लेजेंड दिखाएँ|விளக்கக் குறிப்பைக் காட்டு
+Clipboard|Appunti|Portapapeles|Zwischenablage|क्लिपबोर्ड|கிளிப்போர்டு
+Paste|Incolla|Pegar|Einfügen|पेस्ट करें|ஒட்டு
+Press Ctrl+V to paste|Premi Ctrl+V per incollare|Pulsa Ctrl+V para pegar|Zum Einfügen Ctrl+V drücken|पेस्ट करने के लिए Ctrl+V दबाएँ|ஒட்ட Ctrl+V அழுத்தவும்
+Cut|Taglia|Cortar|Ausschneiden|काटें|வெட்டு
+Copy|Copia|Copiar|Kopieren|कॉपी करें|நகலெடு
+Format painter|Copia formato|Copiar formato|Format übertragen|फ़ॉर्मेट पेंटर|வடிவமைப்பு நகலி
+Font|Carattere|Fuente|Schrift|फ़ॉन्ट|எழுத்துரு
+Font size|Dimensione carattere|Tamaño de fuente|Schriftgröße|फ़ॉन्ट आकार|எழுத்து அளவு
+Other…|Altro…|Otro…|Andere…|अन्य…|மற்றவை…
+Points|Punti|Puntos|Punkt|पॉइंट|புள்ளிகள்
+Grow font|Ingrandisci carattere|Aumentar fuente|Schrift vergrößern|फ़ॉन्ट बड़ा करें|எழுத்தைப் பெரிதாக்கு
+Shrink font|Riduci carattere|Reducir fuente|Schrift verkleinern|फ़ॉन्ट छोटा करें|எழுத்தைச் சிறிதாக்கு
+Bold|Grassetto|Negrita|Fett|बोल्ड|தடித்த
+Italic|Corsivo|Cursiva|Kursiv|इटैलिक|சாய்வு
+Underline|Sottolineato|Subrayado|Unterstrichen|रेखांकित|அடிக்கோடு
+Strikethrough|Barrato|Tachado|Durchgestrichen|काटा हुआ|குறுக்குக்கோடு
+Subscript|Pedice|Subíndice|Tiefgestellt|सबस्क्रिप्ट|கீழ் எழுத்து
+Superscript|Apice|Superíndice|Hochgestellt|सुपरस्क्रिप्ट|மேல் எழுத்து
+Highlight|Evidenzia|Resaltar|Hervorheben|हाइलाइट|தனிப்படுத்து
+No highlight|Nessuna evidenziazione|Sin resaltado|Keine Hervorhebung|कोई हाइलाइट नहीं|தனிப்படுத்தல் இல்லை
+Font colour|Colore carattere|Color de fuente|Schriftfarbe|फ़ॉन्ट का रंग|எழுத்து நிறம்
+Text colour|Colore testo|Color del texto|Textfarbe|टेक्स्ट का रंग|உரை நிறம்
+Automatic|Automatico|Automático|Automatisch|स्वचालित|தானியங்கி
+Clear formatting|Cancella formattazione|Borrar formato|Formatierung löschen|फ़ॉर्मेटिंग हटाएँ|வடிவமைப்பை அழி
+Paragraph|Paragrafo|Párrafo|Absatz|अनुच्छेद|பத்தி
+Bullets|Elenco puntato|Viñetas|Aufzählung|बुलेट|பொட்டுக்குறிகள்
+Numbering|Elenco numerato|Numeración|Nummerierung|क्रमांकन|எண்ணிடல்
+Decrease indent|Riduci rientro|Reducir sangría|Einzug verkleinern|इंडेंट घटाएँ|உள்தள்ளலைக் குறை
+Increase indent|Aumenta rientro|Aumentar sangría|Einzug vergrößern|इंडेंट बढ़ाएँ|உள்தள்ளலை அதிகரி
+Align left|Allinea a sinistra|Alinear a la izquierda|Linksbündig|बाएँ संरेखित करें|இடப்புறம் சீரமை
+Align centre|Allinea al centro|Centrar|Zentrieren|बीच में संरेखित करें|மையத்தில் சீரமை
+Align right|Allinea a destra|Alinear a la derecha|Rechtsbündig|दाएँ संरेखित करें|வலப்புறம் சீரமை
+Centre|Centro|Centro|Zentriert|बीच में|மையம்
+Left|Sinistra|Izquierda|Links|बाएँ|இடது
+Right|Destra|Derecha|Rechts|दाएँ|வலது
+Top|In alto|Arriba|Oben|ऊपर|மேல்
+Middle|Al centro|En medio|Mitte|मध्य|நடு
+Bottom|In basso|Abajo|Unten|नीचे|கீழ்
+Alignment|Allineamento|Alineación|Ausrichtung|संरेखण|சீரமைப்பு
+Styles|Stili|Estilos|Formatvorlagen|शैलियाँ|பாணிகள்
+Style|Stile|Estilo|Stil|शैली|பாணி
+Editing|Modifica|Edición|Bearbeiten|संपादन|திருத்துதல்
+Find and replace|Trova e sostituisci|Buscar y reemplazar|Suchen und ersetzen|ढूँढें और बदलें|கண்டுபிடித்து மாற்று
+Find|Trova|Buscar|Suchen|ढूँढें|கண்டுபிடி
+Replace with|Sostituisci con|Reemplazar con|Ersetzen durch|इससे बदलें|இதனால் மாற்று
+Replace|Sostituisci|Reemplazar|Ersetzen|बदलें|மாற்று
+Replace all|Sostituisci tutto|Reemplazar todo|Alle ersetzen|सभी बदलें|அனைத்தையும் மாற்று
+Replaced {}|Sostituiti: {}|Reemplazados: {}|Ersetzt: {}|बदले गए: {}|மாற்றப்பட்டவை: {}
+Previous|Precedente|Anterior|Zurück|पिछला|முந்தையது
+Next|Successivo|Siguiente|Weiter|अगला|அடுத்தது
+Match case|Maiuscole/minuscole|Distinguir mayúsculas|Groß-/Kleinschreibung beachten|अक्षर केस मिलाएँ|பெரிய/சிறிய எழுத்து பொருத்து
+No matches|Nessun risultato|Sin resultados|Keine Treffer|कोई मिलान नहीं|பொருத்தங்கள் இல்லை
+{} of {}|{} di {}|{} de {}|{} von {}|{2} में से {1}|{2} இல் {1}
+Select all|Seleziona tutto|Seleccionar todo|Alles auswählen|सभी चुनें|அனைத்தையும் தேர்ந்தெடு
+Tables|Tabelle|Tablas|Tabellen|तालिकाएँ|அட்டவணைகள்
+Table|Tabella|Tabla|Tabelle|तालिका|அட்டவணை
+Insert table|Inserisci tabella|Insertar tabla|Tabelle einfügen|तालिका डालें|அட்டவணையைச் செருகு
+{} × {} table|Tabella {} × {}|Tabla de {} × {}|Tabelle {} × {}|{} × {} तालिका|{} × {} அட்டவணை
+{} by {}|{} per {}|{} por {}|{} mal {}|{} गुणा {}|{} × {}
+Rows|Righe|Filas|Zeilen|पंक्तियाँ|வரிசைகள்
+Columns|Colonne|Columnas|Spalten|स्तंभ|நெடுவரிசைகள்
+Picture|Immagine|Imagen|Bild|चित्र|படம்
+Picture…|Immagine…|Imagen…|Bild…|चित्र…|படம்…
+Link|Collegamento|Enlace|Link|लिंक|இணைப்பு
+Links|Collegamenti|Enlaces|Links|लिंक|இணைப்புகள்
+Link…|Collegamento…|Enlace…|Link…|लिंक…|இணைப்பு…
+Address|Indirizzo|Dirección|Adresse|पता|முகவரி
+Text|Testo|Texto|Text|टेक्स्ट|உரை
+Date|Data|Fecha|Datum|तारीख|தேதி
+Symbol|Simbolo|Símbolo|Symbol|प्रतीक|சின்னம்
+Size|Dimensioni|Tamaño|Größe|आकार|அளவு
+Background|Sfondo|Fondo|Hintergrund|पृष्ठभूमि|பின்னணி
+Custom…|Personalizza…|Personalizar…|Benutzerdefiniert…|कस्टम…|தனிப்பயன்…
+Custom size…|Dimensioni personalizzate…|Tamaño personalizado…|Eigene Größe…|कस्टम आकार…|தனிப்பயன் அளவு…
+Zoom|Zoom|Zoom|Zoom|ज़ूम|பெரிதாக்கம்
+Zoom in|Ingrandisci|Acercar|Vergrößern|ज़ूम इन|பெரிதாக்கு
+Zoom out|Riduci|Alejar|Verkleinern|ज़ूम आउट|சிறிதாக்கு
+Reset zoom|Ripristina zoom|Restablecer zoom|Zoom zurücksetzen|ज़ूम रीसेट करें|பெரிதாக்கத்தை மீட்டமை
+Show|Mostra|Mostrar|Anzeigen|दिखाएँ|காட்டு
+Merge cells|Unisci celle|Combinar celdas|Zellen verbinden|सेल मिलाएँ|கலங்களை ஒன்றிணை
+Duplicate|Duplica|Duplicar|Duplizieren|डुप्लिकेट|பிரதி எடு
+Order|Ordine|Orden|Reihenfolge|क्रम|வரிசை முறை
+Apply|Applica|Aplicar|Anwenden|लागू करें|பயன்படுத்து
+Clear|Cancella|Borrar|Löschen|साफ़ करें|அழி
+Reset|Ripristina|Restablecer|Zurücksetzen|रीसेट|மீட்டமை
+None|Nessuno|Ninguno|Keine|कोई नहीं|எதுவுமில்லை
+(none)|(nessuno)|(ninguno)|(keine)|(कोई नहीं)|(எதுவுமில்லை)
+(blank)|(vuoto)|(vacío)|(leer)|(खाली)|(வெற்று)
+Line spacing|Interlinea|Interlineado|Zeilenabstand|पंक्ति दूरी|வரி இடைவெளி
+Select some text first|Seleziona prima del testo|Selecciona antes un texto|Wählen Sie zuerst Text aus|पहले कुछ टेक्स्ट चुनें|முதலில் உரையைத் தேர்ந்தெடுக்கவும்

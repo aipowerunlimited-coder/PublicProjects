@@ -23,7 +23,7 @@ jobs:
       - run: node tools/build.mjs
         working-directory: deskleaf
       - run: mkdir site && cp index.html site/ && cp -r deskleaf/_site site/deskleaf
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

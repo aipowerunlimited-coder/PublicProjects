@@ -7,6 +7,8 @@ It opens and saves .docx, .xlsx and .pptx files. There is no account and nothing
 
 Made for Windows PCs, not tested on other devices.
 
+![Deskleaf home screen with Writer, Sheets, Slides and Snap](icons/home.png)
+
 | Tool | What it does |
 | --- | --- |
 | Writer | Letters, reports and résumés |

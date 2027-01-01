@@ -2,7 +2,7 @@
 /* Automatic updates. The browser downloads a new version in the background. It is switched on
    only while no document is open in this window, so nobody is interrupted or loses work. */
 const Update = {
-  version: VERSION, reg: null, stale: false,
+  version: VERSION, reg: null, stale: false, busy: 0,
   async start() {
     if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
     const had = !!navigator.serviceWorker.controller; let first = !had;
@@ -15,7 +15,7 @@ const Update = {
     document.addEventListener('visibilitychange', () => { if (!document.hidden) this.check(); });
   },
   apply() {
-    if (location.hash.length > 1 || Shell.meta || document.querySelector('dialog[open]')) return;
+    if (this.busy || location.hash.length > 1 || Shell.meta || document.querySelector('dialog[open]')) return;
     if (this.stale) return location.reload();
     this.reg?.waiting?.postMessage('activate');
   },

@@ -27,7 +27,17 @@
       "application/vnd.openxmlformats-officedocument.wordprocessingml.document": [".docx"],
       "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": [".xlsx"],
       "application/vnd.openxmlformats-officedocument.presentationml.presentation": [".pptx"],
-      "text/csv": [".csv"]
+      "text/csv": [".csv"],
+      "text/tab-separated-values": [".tsv"],
+      "text/plain": [".txt"],
+      "text/html": [".html", ".htm"],
+      "image/png": [".png"],
+      "image/jpeg": [".jpg", ".jpeg"],
+      "image/webp": [".webp"],
+      "image/gif": [".gif"],
+      "image/bmp": [".bmp"],
+      "video/mp4": [".mp4"],
+      "video/webm": [".webm"]
     }
   }]
 }

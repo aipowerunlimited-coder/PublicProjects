@@ -26,6 +26,12 @@ It then opens from the Start menu, works offline and updates itself.
 To use it without installing, download this repository (Code > Download ZIP), unzip it and open `deskleaf/app/index.html`.
 A downloaded copy does not update itself.
 
+### Open files by double-clicking
+
+Once installed, right-click a file in Windows, choose **Open with > Choose another app**, pick **Deskleaf** and then **Always**.
+After that, files of that type open in Deskleaf when you double-click them. Windows asks once for each type.
+This works for .docx, .xlsx, .pptx, .csv, .tsv, .txt, .html, .htm, .png, .jpg, .jpeg, .webp, .gif, .bmp, .mp4 and .webm.
+
 ## Languages
 
 Menus, messages and the install page are available in English, Italian, Spanish, German, Hindi and Tamil. Deskleaf follows your browser's language; change it with the language button on the home screen. Your documents are never translated. Function names, fonts and the text inside templates stay in English.
